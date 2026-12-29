@@ -49,7 +49,7 @@ def activity():
 def write(dest):
     dest.mkdir(parents=True,exist_ok=True);fit,_=dq.fits("exploring");fixed,_=cap.fits()
     rng=np.random.default_rng(t.SPEC["evaluation_seed"]);n=t.SPEC["evaluation_paths"];r0=rng.integers(0,3,n);ur=rng.random((n,t.H));ua=rng.random((n,t.H))
-    rows=[];contrasts=[]
+    rows=[];contrasts=[];rngb=np.random.default_rng(197212)
     for i,rho in enumerate(t.RHOS):
         base=t.controls(rho)[0];_,_,mand=cap.mandatory_dp(rho)
         pols=[("early forced DP",[(0,base[1])]),("deadline committed DP",[(0,mand)]),("optional DP",[(0,base[0])]),("optional Double Q",[(s,t.deploy(z,t.K,i)) for s,z in zip(t.SEEDS,fit[t.K])]),("deadline Double Q",[(s,cap.policy(*z,i)) for s,z in zip(t.SEEDS,fixed)])]
@@ -61,9 +61,10 @@ def write(dest):
                 rows.append([rho,name,seed,*served,served.sum(),opp.sum(),100*served.sum()/opp.sum(),x[:,-1].mean(),pe,sp,x[:,0].mean()])
         for a,b in [("deadline committed DP","early forced DP"),("optional DP","deadline committed DP")]:
             x=dic[a,0]-dic[b,0]
-            contrasts.append([rho,a,b,np.mean(x[:,0]),np.mean(x[:,1:3].sum(1)),np.mean(x[:,-1]),*corr(x[:,0],x[:,1:3].sum(1))])
+            boots=np.array([x[rngb.integers(0,n,n),-1].mean() for _ in range(3000)])
+            contrasts.append([rho,a,b,np.mean(x[:,0]),np.mean(x[:,1:3].sum(1)),np.mean(x[:,-1]),*np.quantile(boots,[.025,.975]),*corr(x[:,0],x[:,1:3].sum(1))])
     write_csv(dest/"service_outcomes.csv",["rho","policy","seed","expected_mri_units","expected_ct_units","expected_service_units","expected_headroom_units","ratio_of_expected_service_pct","mean_path_fulfilment_pct","pearson_npv_service_units","spearman_npv_service_units","mc_npv"],rows)
-    write_csv(dest/"service_contrasts.csv",["rho","policy","reference","delta_npv","delta_service_units","delta_path_fulfilment_pp","pearson_paired_deltas","spearman_paired_deltas"],contrasts)
+    write_csv(dest/"service_contrasts.csv",["rho","policy","reference","delta_npv","delta_service_units","delta_path_fulfilment_pp","fulfilment_lo","fulfilment_hi","pearson_paired_deltas","spearman_paired_deltas"],contrasts)
     rows,summary=activity()
     write_csv(dest/"radnet_yoy.csv",["quarter","selected_procedures","selected_procedures_yoy_pct","revenue_yoy_pct","adj_ebitda_yoy_pct","mri_ct_share_change_pp","adj_ebitda_margin_change_pp"],rows)
     write_csv(dest/"radnet_correlation.csv",["x","y","n","pearson_r","spearman_r"],summary)

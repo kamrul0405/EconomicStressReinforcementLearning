@@ -26,3 +26,5 @@ economics, a forecast or proof of causality. Sources are the existing
 RadNet release/filing tables; for the retrospective correlations use
 disclosed counts, not future-information claims. NHS separate workload
 replay is not the synthetic original 12.57 pp access contrast.
+
+Report paired percentile bootstrap interval (3,000 matched path resamples) for deterministic policy fulfilment contrasts, conditional on the simulator.
