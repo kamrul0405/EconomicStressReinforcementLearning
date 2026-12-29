@@ -215,7 +215,8 @@ def margins(q):
     best=np.sort(q,axis=-1)
     return best[...,-1]-best[...,-2]
 
-def analyse(fit,dest):
+def analyse(fit,dest,learned_labels=None):
+    labels=METHODS if learned_labels is None else METHODS[:6]+list(learned_labels)
     dest.mkdir(parents=True,exist_ok=True)
     exact=[];states=[];counter=[];paths=[];switch=[]
     rng=np.random.default_rng(SPEC["evaluation_seed"]);n=SPEC["evaluation_paths"]
@@ -232,7 +233,7 @@ def analyse(fit,dest):
                 if j>=6:
                     c=K if j==6 else 1;z=fit[c][SEEDS.index(seed)]
                     stoch=backward(rho,policy=deploy(z,c,i,False))[0][0,EMPTY].mean()
-                exact.append([rho,METHODS[j],seed,*val,val.mean(),stoch,v[0,EMPTY].mean()-val.mean(),traj[:,0].mean(),np.quantile(traj[:,0],.1),traj[:,5].mean(),traj[:,1].mean(),traj[:,2].mean(),traj[:,3].mean(),traj[:,4].mean()])
+                exact.append([rho,labels[j],seed,*val,val.mean(),stoch,v[0,EMPTY].mean()-val.mean(),traj[:,0].mean(),np.quantile(traj[:,0],.1),traj[:,5].mean(),traj[:,1].mean(),traj[:,2].mean(),traj[:,3].mean(),traj[:,4].mean()])
         for t in range(H):
             for a,(m,c) in enumerate(ASSETS):
                 if m+c>t or not MASK[a,1:].any():continue
@@ -269,7 +270,7 @@ def analyse(fit,dest):
             bs=np.empty(SPEC["bootstrap_draws"])
             for k in range(len(bs)):
                 bs[k]=x[rngb.integers(0,len(SEEDS),len(SEEDS))][:,rngb.integers(0,n,n)].mean()
-            switch.append([rho,METHODS[a],METHODS[b],x.mean(),*np.quantile(bs,[.025,.975])])
+            switch.append([rho,labels[a],labels[b],x.mean(),*np.quantile(bs,[.025,.975])])
     write_csv(dest/"exact_and_path_summary.csv",["rho","policy","seed","value_low","value_mri","value_ct","exact_npv","exact_stochastic_npv","regret","mc_npv","p10_npv","negative_fraction","mean_spend","mean_first_order_quarter_none16","wait_then_order_fraction","mean_feasible_wait_quarters"],exact)
     write_csv(dest/"state_policy.csv",["rho","quarter","mri","ct","regime","dp_action","wait_minus_invest","optimal_margin","full_p_wait","full_p_mri","full_p_ct","full_exact_action_fraction","masked_p_wait","masked_p_mri","masked_p_ct","masked_exact_action_fraction"],states)
     write_csv(dest/"persistence_counterfactuals.csv",["quarter","mri","ct","regime","iid_action","persistent_action","iid_wait_minus_invest","persistent_wait_minus_invest","iid_margin","persistent_margin","full_pair_accuracy","masked_pair_accuracy"],counter)
