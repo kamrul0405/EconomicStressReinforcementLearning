@@ -215,5 +215,13 @@ def main():
         subprocess.run([sys.executable, "scripts/forward_figure.py", "--verify"], cwd=ROOT, check=True)
 
 
+    if (ROOT / "configs/decision_audit.json").is_file():
+        # LP solvers can choose different optimal allocations under degeneracy.
+        # Audit recorded outcomes and deterministic inference by default; use
+        # python -m src.decision_audit --verify for a full solver replay.
+        subprocess.run([sys.executable, "-m", "src.decision_audit", "--verify", "--traces"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/decision_audit_figure.py", "--verify"], cwd=ROOT, check=True)
+
+
 if __name__ == "__main__":
     main()

@@ -249,3 +249,35 @@ checks, local experiments, validation and repository maintenance. Results are
 from recorded simulator runs, not generated numerical claims. The author is
 responsible for reviewing the results, research decisions and disclosure before
 submission.
+
+## Price-aware decision and inference audit (exploratory extension)
+
+A transparent one-step linear programme directly optimises feasible regional
+spending under the same spending ratio and budget as the PPO agents. It has
+no realised future information. On 23,552 fresh matched simulated trajectories,
+minimum-access PPO had a 2.30 pp larger gap and 1.23 pp lower minimum access
+than the corresponding LP in the nominal case. Under increased price
+disparity the direction reversed, but the conditional seed intervals for
+coverage and equity crossed zero. This reinforces the importance of strong
+decision-theoretic controls, not a claim that reinforcement learning wins.
+
+![One-step benchmark and uncertainty sensitivity](figures/decision_audit/decision_audit.png)
+
+A separate crossed bootstrap of training seeds and matched shocks keeps the
+overlapping historical ICB panels fixed. In pressure-ranked MRI replay the
+held-out minimum-objective coverage contrast remains positive under each
+leave-one-seed-out comparison, while gap and minimum-access intervals still
+cross zero. Five training seeds preclude calibrated population inference.
+
+[Protocol](docs/decision-audit-protocol.md) · [Results and limitations](docs/decision-audit-results.md) ·
+[Numeric outcomes](results/decision_audit/contrasts.csv) ·
+[Uncertainty sensitivity](results/decision_audit/uncertainty.csv).
+
+```sh
+python -m src.decision_audit --verify --traces
+python scripts/decision_audit_figure.py --verify
+```
+
+The frozen-actor full replay omits `--traces`. No new fits or changes to the
+prior coursework release are required. The additional research implementation
+and analysis were AI-assisted.

@@ -36,3 +36,4 @@ tyro==1.0.17
 tzdata==2026.6
 Werkzeug==3.1.9
 imageio==2.37.2
+scipy==1.17.0
