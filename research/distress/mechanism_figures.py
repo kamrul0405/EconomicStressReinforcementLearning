@@ -36,7 +36,7 @@ for ax,market in zip(axes,['US','NHS']):
     exact=[g['masked reactive DP'],g['full-information DP']]
     x=np.arange(2)
     ax.plot(x,exact,'o-',lw=2,color=navy,label='Exact optimum');ax.plot(x,learned,'s--',lw=2,color=teal,label='Learned PPO')
-    for j,val in enumerate(exact):ax.annotate(f'{val:.5f}',(j,val),xytext=(0,8),textcoords='offset points',ha='center',fontsize=8,color=navy)
+    for j,val in enumerate(exact):ax.annotate(f'{val:.5f}',(j,val),xytext=(12 if j==0 else -4,10),textcoords='offset points',ha='center',fontsize=8,color=navy)
     pad=max(exact+learned)-min(exact+learned)
     ax.set_ylim(min(exact+learned)-.25*pad,max(exact+learned)+.40*pad)
     ax.set(xticks=x,xticklabels=['Capacity hidden','Capacity observed'],ylabel='Incremental NPV (units)')
@@ -62,7 +62,7 @@ fig,ax=plt.subplots(figsize=(6.9,3.05),layout='constrained')
 ax.plot(100*f.fulfilment,f.npv,'o-',ms=3,color=navy,label='Exact weighted-objective policies')
 best=f[f.fulfilment>=.95].npv.idxmax();b=f.loc[best]
 ax.scatter([100*b.fulfilment],[b.npv],c=gold,edgecolor=navy,s=90,zorder=5)
-ax.annotate(f'{100*b.fulfilment:.2f}% served\nNPV {b.npv:.5f}',(100*b.fulfilment,b.npv),xytext=(-96,13),textcoords='offset points',arrowprops={'arrowstyle':'-','color':navy},fontsize=9)
+ax.annotate(f'{100*b.fulfilment:.2f}% served\nNPV {b.npv:.5f}',(100*b.fulfilment,b.npv),xytext=(-99,-27),textcoords='offset points',arrowprops={'arrowstyle':'-','color':navy},fontsize=9)
 for name,col,mark in [('No response',rust,'D'),('Immediate A then B',grey,'^'),('PPO full',teal,'s'),('Service-max DP',rust,'v')]:
     z=d.loc[name]; ax.scatter(100*z.fulfilment,z.npv,c=col,marker=mark,s=65,label=name,zorder=4)
 ax.axvline(95,color=grey,ls=':',lw=1);ax.set(xlabel='Discounted displaced workload served (%)',ylabel='Incremental NPV (units)');ax.set_title('A service commitment changes the financial optimum',loc='left');ax.legend(frameon=False,fontsize=8,loc='lower left',ncol=2)
@@ -76,7 +76,7 @@ box(.15,1.45,2.1,1.1,'Closed provider','0.4914 displaced units',navy)
 box(3.15,2.48,2.5,1.03,'Receiver A','0.2948  |  60%',rust)
 box(3.15,.46,2.5,1.03,'Receiver B','0.1965  |  40%',teal)
 for y in [3,1]: ax.annotate('',xy=(3.1,y),xytext=(2.3,2),arrowprops={'arrowstyle':'-|>','lw':2,'color':grey})
-ax.annotate('Redirect if\nspare capacity',xy=(4.65,1.55),xytext=(4.65,2.40),ha='center',va='center',fontsize=7,arrowprops={'arrowstyle':'<->','color':grey})
+ax.annotate('',xy=(4.1,1.56),xytext=(4.1,2.39),arrowprops={'arrowstyle':'<->','color':grey}); ax.text(4.26,1.98,'Redirect if\nspare capacity',va='center',fontsize=7,color=navy)
 for y,l,svc,cash,col in [(2.48,'Expand A',.43957,.006314,rust),(.46,'Expand B',.35633,.017967,teal)]:
     ax.text(6.0,y+.85,l,weight='bold',color=col,fontsize=10)
     ax.barh(y+.48,3.5*svc/.491368,left=6,height=.22,color=col);ax.barh(y+.48,3.5*(.491368-svc)/.491368,left=6+3.5*svc/.491368,height=.22,color='#E0E5EA')
@@ -84,4 +84,5 @@ for y,l,svc,cash,col in [(2.48,'Expand A',.43957,.006314,rust),(.46,'Expand B',.
 ax.text(.15,3.75,'Same shock. Same investment cost. Different financial outcomes.',color=navy,weight='bold',fontsize=12)
 ax.text(6,.09,'Coloured = served; grey = unserved',fontsize=8,color=navy)
 save(fig,'network_mechanism')
+
 
