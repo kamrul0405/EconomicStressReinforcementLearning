@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "weights": [
+    0,
+    0.25
+  ],
+  "rollout_paths": 256,
+  "updates": 400,
+  "minibatch": 1024,
+  "epochs": 4,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "lr": 0.01,
+  "min_lr": 0.001,
+  "max_grad_norm": 0.5,
+  "parameter_limit": 6,
+  "initial_logstd": -0.5,
+  "validation_start": 210000,
+  "validation_count": 128,
+  "eval_start": 220000,
+  "eval_count": 512,
+  "bootstrap_seed": 43901,
+  "bootstrap_draws": 5000
+}
