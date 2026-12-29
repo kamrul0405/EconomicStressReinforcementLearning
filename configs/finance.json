@@ -1,0 +1,68 @@
+{
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "rollout_paths": 256,
+  "updates": 200,
+  "weights": [
+    0,
+    0.5
+  ],
+  "base_contribution": 0.12,
+  "discount_annual": 0.08,
+  "contribution_grid": [
+    0.06,
+    0.12,
+    0.18,
+    0.24
+  ],
+  "discount_grid": [
+    0.04,
+    0.08,
+    0.12,
+    0.16
+  ],
+  "capacity_ratios": [
+    0.61,
+    0.73,
+    0.95,
+    0.87
+  ],
+  "unit_price": [
+    1.35,
+    1.1,
+    0.85,
+    0.95
+  ],
+  "path_start": 250000,
+  "path_count": 256,
+  "bootstrap_seed": 57193,
+  "bootstrap_draws": 3000,
+  "modalities": [
+    "MRI",
+    "CT",
+    "Ultrasound",
+    "Mammography"
+  ],
+  "synthetic_cases": [
+    {
+      "name": "base",
+      "price_multiplier": 1,
+      "margin_multiplier": 1
+    },
+    {
+      "name": "capex inflation",
+      "price_multiplier": 1.25,
+      "margin_multiplier": 1
+    },
+    {
+      "name": "margin compression",
+      "price_multiplier": 1,
+      "margin_multiplier": 0.75
+    }
+  ]
+}
