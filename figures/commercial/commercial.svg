@@ -398,64 +398,64 @@ L 170.105953 68.328
    </g>
    <g id="legend_1">
     <g id="line2d_24">
-     <path d="M 72.378 76.453
-L 78.878 76.453
-L 85.378 76.453
+     <path d="M 99.674063 121.435574
+L 106.174063 121.435574
+L 112.674063 121.435574
 " style="fill: none; stroke: #00796f; stroke-width: 1.4; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m93a22fdeba" x="78.878" y="76.453" style="fill: #00796f; stroke: #00796f"/>
+      <use xlink:href="#m93a22fdeba" x="106.174063" y="121.435574" style="fill: #00796f; stroke: #00796f"/>
      </g>
     </g>
     <g id="text_13">
-     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="90.578" y="78.728" transform="rotate(-0 90.578 78.728)">MRI</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="117.874063" y="123.710574" transform="rotate(-0 117.874063 123.710574)">MRI</text>
     </g>
     <g id="line2d_25">
-     <path d="M 72.378 85.643391
-L 78.878 85.643391
-L 85.378 85.643391
+     <path d="M 99.674063 130.625965
+L 106.174063 130.625965
+L 112.674063 130.625965
 " style="fill: none; stroke: #bc4b24; stroke-width: 1.4; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m4031929b7e" x="78.878" y="85.643391" style="fill: #bc4b24; stroke: #bc4b24"/>
+      <use xlink:href="#m4031929b7e" x="106.174063" y="130.625965" style="fill: #bc4b24; stroke: #bc4b24"/>
      </g>
     </g>
     <g id="text_14">
-     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="90.578" y="87.918391" transform="rotate(-0 90.578 87.918391)">CT</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="117.874063" y="132.900965" transform="rotate(-0 117.874063 132.900965)">CT</text>
     </g>
     <g id="line2d_26">
-     <path d="M 72.378 94.833781
-L 78.878 94.833781
-L 85.378 94.833781
+     <path d="M 99.674063 139.816355
+L 106.174063 139.816355
+L 112.674063 139.816355
 " style="fill: none; stroke: #4059a4; stroke-width: 1.4; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mcda3f2d9cc" x="78.878" y="94.833781" style="fill: #4059a4; stroke: #4059a4"/>
+      <use xlink:href="#mcda3f2d9cc" x="106.174063" y="139.816355" style="fill: #4059a4; stroke: #4059a4"/>
      </g>
     </g>
     <g id="text_15">
-     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="90.578" y="97.108781" transform="rotate(-0 90.578 97.108781)">Ultrasound</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="117.874063" y="142.091355" transform="rotate(-0 117.874063 142.091355)">Ultrasound</text>
     </g>
     <g id="line2d_27">
-     <path d="M 132.463391 76.453
-L 138.963391 76.453
-L 145.463391 76.453
+     <path d="M 159.759453 121.435574
+L 166.259453 121.435574
+L 172.759453 121.435574
 " style="fill: none; stroke: #789b5c; stroke-width: 1.4; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mcaa0446da1" x="138.963391" y="76.453" style="fill: #789b5c; stroke: #789b5c"/>
+      <use xlink:href="#mcaa0446da1" x="166.259453" y="121.435574" style="fill: #789b5c; stroke: #789b5c"/>
      </g>
     </g>
     <g id="text_16">
-     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="150.663391" y="78.728" transform="rotate(-0 150.663391 78.728)">Radiography</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="177.959453" y="123.710574" transform="rotate(-0 177.959453 123.710574)">Radiography</text>
     </g>
     <g id="line2d_28">
-     <path d="M 132.463391 85.655578
-L 138.963391 85.655578
-L 145.463391 85.655578
+     <path d="M 159.759453 130.638152
+L 166.259453 130.638152
+L 172.759453 130.638152
 " style="fill: none; stroke: #8062a0; stroke-width: 1.4; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#me122dfe459" x="138.963391" y="85.655578" style="fill: #8062a0; stroke: #8062a0"/>
+      <use xlink:href="#me122dfe459" x="166.259453" y="130.638152" style="fill: #8062a0; stroke: #8062a0"/>
      </g>
     </g>
     <g id="text_17">
-     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="150.663391" y="87.930578" transform="rotate(-0 150.663391 87.930578)">Nuclear</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #243649" x="177.959453" y="132.913152" transform="rotate(-0 177.959453 132.913152)">Nuclear</text>
     </g>
    </g>
   </g>

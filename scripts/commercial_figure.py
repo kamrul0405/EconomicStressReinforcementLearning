@@ -38,7 +38,7 @@ def draw(dest,score):
     ax.set_xticks([0,5,10],["FY15","FY20","FY25"])
     ax.set_ylabel("Medicare services (million)")
     ax.set_title("a  Australian activity observations",loc="left",fontsize=10,color=TEAL,weight="bold")
-    ax.legend(frameon=False,fontsize=6.5,ncol=2,loc="upper left")
+    ax.legend(frameon=False,fontsize=6.5,ncol=2,loc="center",bbox_to_anchor=(.43,.53))
     ax=axs[1]
     x=np.arange(len(MARKETS));width=.19
     for k,(method,label,color) in enumerate(zip(METHODS,LABELS,COLORS)):
