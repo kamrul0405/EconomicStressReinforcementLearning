@@ -1,0 +1,13 @@
+{
+  "path_start": 88000,
+  "path_count": 256,
+  "bootstrap_seed": 28072,
+  "bootstrap_draws": 10000,
+  "minimum_weight": 0.25,
+  "scenarios": [
+    {"name": "nominal", "overrides": {}},
+    {"name": "price_disparity", "overrides": {"unit_price": [0.8, 1.0, 2.4, 1.4]}},
+    {"name": "capital_cut", "overrides": {"budget": 2.25}},
+    {"name": "demand_shift", "overrides": {"growth": 0.012, "demand_sd": 0.11}}
+  ]
+}
