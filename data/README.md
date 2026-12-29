@@ -31,3 +31,5 @@ equipment-sale proceeds, New Jersey Imaging Network capex and one-time
 lease buyouts according to the issuer; FY2025 management capex is not
 consolidated GAAP capex. These USD figures contextualise the experiment
 but do not calibrate actual company cash flows or prove causality.
+
+Australian transfer: aihw_imaging_chart.csv contains approximate rounded million-service values digitised from the AIHW published Figure 5; not an exact claims microdataset. See docs/australia-protocol.md. idx_financial_context.csv contains reported commercial-context metrics in AUD millions; blank fields are not inferred.

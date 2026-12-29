@@ -1,0 +1,274 @@
+case,method,metric,mean
+equal contribution,standard_ppo,coverage_pp,83.36362690323965
+equal contribution,standard_ppo,gap_pp,28.527144578533573
+equal contribution,standard_ppo,minimum_pp,66.23756368157888
+equal contribution,standard_ppo,weighted_pv_visits,402.35481129340445
+equal contribution,standard_ppo,pv_capex,50.28510264997481
+equal contribution,standard_ppo,npv,-2.0025252947662677
+equal contribution,standard_ppo,break_even,0.1317141692295646
+equal contribution,standard_ppo,final3_coverage_pp,80.915456581244
+equal contribution,standard_ppo,final3_gap_pp,31.04245640798991
+equal contribution,standard_ppo,final3_minimum_pp,65.40622660358292
+equal contribution,standard_ppo,negative_npv_pct,33.28125
+equal contribution,standard_ppo,npv_p10,-20.204462259992543
+equal contribution,standard_ppo,npv_p90,5.412062823024557
+equal contribution,minimum_ppo,coverage_pp,84.0097409765597
+equal contribution,minimum_ppo,gap_pp,29.963365476330637
+equal contribution,minimum_ppo,minimum_pp,64.49684394475054
+equal contribution,minimum_ppo,weighted_pv_visits,446.90182757779155
+equal contribution,minimum_ppo,pv_capex,50.28510264997481
+equal contribution,minimum_ppo,npv,3.3431166593601844
+equal contribution,minimum_ppo,break_even,0.11310473116156579
+equal contribution,minimum_ppo,final3_coverage_pp,82.23565174555412
+equal contribution,minimum_ppo,final3_gap_pp,31.34122099503635
+equal contribution,minimum_ppo,final3_minimum_pp,64.25644344408455
+equal contribution,minimum_ppo,negative_npv_pct,20.46875
+equal contribution,minimum_ppo,npv_p10,-2.8287237801629614
+equal contribution,minimum_ppo,npv_p90,7.520387241118808
+equal contribution,priority,coverage_pp,83.84171513701227
+equal contribution,priority,gap_pp,18.146711973214117
+equal contribution,priority,minimum_pp,74.72894185639267
+equal contribution,priority,weighted_pv_visits,433.1439300182898
+equal contribution,priority,pv_capex,50.28510264997481
+equal contribution,priority,npv,1.692168952219965
+equal contribution,priority,break_even,0.11620392813068978
+equal contribution,priority,final3_coverage_pp,82.39404780895491
+equal contribution,priority,final3_gap_pp,15.942255224170651
+equal contribution,priority,final3_minimum_pp,75.7815729779918
+equal contribution,priority,negative_npv_pct,14.0625
+equal contribution,priority,npv_p10,-0.34229604633731014
+equal contribution,priority,npv_p90,3.804420755041008
+equal contribution,equal,coverage_pp,84.1927676632962
+equal contribution,equal,gap_pp,25.101401720222807
+equal contribution,equal,minimum_pp,68.26517858728582
+equal contribution,equal,weighted_pv_visits,458.7547781161047
+equal contribution,equal,pv_capex,50.28510264997481
+equal contribution,equal,npv,4.765470723957764
+equal contribution,equal,break_even,0.10965532828948807
+equal contribution,equal,final3_coverage_pp,82.7021808537562
+equal contribution,equal,final3_gap_pp,26.779927379960487
+equal contribution,equal,final3_minimum_pp,67.93894050111233
+equal contribution,equal,negative_npv_pct,0.0
+equal contribution,equal,npv_p10,3.317947349722701
+equal contribution,equal,npv_p90,6.1139368275835935
+equal contribution,financial_lp,coverage_pp,84.9106541807332
+equal contribution,financial_lp,gap_pp,40.19909513038404
+equal contribution,financial_lp,minimum_pp,55.486740021546304
+equal contribution,financial_lp,weighted_pv_visits,510.08071841792196
+equal contribution,financial_lp,pv_capex,50.28510264997481
+equal contribution,financial_lp,npv,10.92458356017583
+equal contribution,financial_lp,break_even,0.09878272248745731
+equal contribution,financial_lp,final3_coverage_pp,84.18272583010655
+equal contribution,financial_lp,final3_gap_pp,45.63677990992281
+equal contribution,financial_lp,final3_minimum_pp,50.54456636199939
+equal contribution,financial_lp,negative_npv_pct,0.0
+equal contribution,financial_lp,npv_p10,7.26337497474524
+equal contribution,financial_lp,npv_p90,14.174985230400324
+equal contribution,financial_ppo,coverage_pp,84.68690851085198
+equal contribution,financial_ppo,gap_pp,41.01254897810939
+equal contribution,financial_ppo,minimum_pp,54.503495269806216
+equal contribution,financial_ppo,weighted_pv_visits,494.70335639229836
+equal contribution,financial_ppo,pv_capex,50.28510264997481
+equal contribution,financial_ppo,npv,9.079300117100997
+equal contribution,financial_ppo,break_even,0.10182961155642185
+equal contribution,financial_ppo,final3_coverage_pp,83.69643030378867
+equal contribution,financial_ppo,final3_gap_pp,47.688394005418004
+equal contribution,financial_ppo,final3_minimum_pp,48.807387434765054
+equal contribution,financial_ppo,negative_npv_pct,0.0
+equal contribution,financial_ppo,npv_p10,5.941324310408883
+equal contribution,financial_ppo,npv_p90,12.034450796098165
+equal contribution,balanced_ppo,coverage_pp,84.685400347112
+equal contribution,balanced_ppo,gap_pp,41.01014358996706
+equal contribution,balanced_ppo,minimum_pp,54.52465580048175
+equal contribution,balanced_ppo,weighted_pv_visits,494.61999149727234
+equal contribution,balanced_ppo,pv_capex,50.28510264997481
+equal contribution,balanced_ppo,npv,9.069296329697886
+equal contribution,balanced_ppo,break_even,0.10184907593558105
+equal contribution,balanced_ppo,final3_coverage_pp,83.69320418658114
+equal contribution,balanced_ppo,final3_gap_pp,47.678680559638096
+equal contribution,balanced_ppo,final3_minimum_pp,48.84410144602673
+equal contribution,balanced_ppo,negative_npv_pct,0.0
+equal contribution,balanced_ppo,npv_p10,5.852942916188416
+equal contribution,balanced_ppo,npv_p90,12.05011773616324
+US payment proxy,standard_ppo,coverage_pp,83.36362690323965
+US payment proxy,standard_ppo,gap_pp,28.527144578533573
+US payment proxy,standard_ppo,minimum_pp,66.23756368157888
+US payment proxy,standard_ppo,weighted_pv_visits,598.0049055545751
+US payment proxy,standard_ppo,pv_capex,50.28510264997481
+US payment proxy,standard_ppo,npv,21.475486016574216
+US payment proxy,standard_ppo,break_even,0.08638261211905587
+US payment proxy,standard_ppo,final3_coverage_pp,80.915456581244
+US payment proxy,standard_ppo,final3_gap_pp,31.04245640798991
+US payment proxy,standard_ppo,final3_minimum_pp,65.40622660358292
+US payment proxy,standard_ppo,negative_npv_pct,0.0
+US payment proxy,standard_ppo,npv_p10,5.40198153858194
+US payment proxy,standard_ppo,npv_p90,37.312453113102926
+US payment proxy,minimum_ppo,coverage_pp,84.0097409765597
+US payment proxy,minimum_ppo,gap_pp,29.963365476330637
+US payment proxy,minimum_ppo,minimum_pp,64.49684394475054
+US payment proxy,minimum_ppo,weighted_pv_visits,583.6390074503249
+US payment proxy,minimum_ppo,pv_capex,50.28510264997481
+US payment proxy,minimum_ppo,npv,19.751578244064195
+US payment proxy,minimum_ppo,break_even,0.0872106348144956
+US payment proxy,minimum_ppo,final3_coverage_pp,82.23565174555412
+US payment proxy,minimum_ppo,final3_gap_pp,31.34122099503635
+US payment proxy,minimum_ppo,final3_minimum_pp,64.25644344408455
+US payment proxy,minimum_ppo,negative_npv_pct,0.0
+US payment proxy,minimum_ppo,npv_p10,8.784797571830374
+US payment proxy,minimum_ppo,npv_p90,32.30536498645879
+US payment proxy,priority,coverage_pp,83.84171513701227
+US payment proxy,priority,gap_pp,18.146711973214117
+US payment proxy,priority,minimum_pp,74.72894185639267
+US payment proxy,priority,weighted_pv_visits,713.6352684114094
+US payment proxy,priority,pv_capex,50.28510264997481
+US payment proxy,priority,npv,35.35112955939431
+US payment proxy,priority,break_even,0.07051081272745488
+US payment proxy,priority,final3_coverage_pp,82.39404780895491
+US payment proxy,priority,final3_gap_pp,15.942255224170651
+US payment proxy,priority,final3_minimum_pp,75.7815729779918
+US payment proxy,priority,negative_npv_pct,0.0
+US payment proxy,priority,npv_p10,32.28064460674135
+US payment proxy,priority,npv_p90,38.467074244371815
+US payment proxy,equal,coverage_pp,84.1927676632962
+US payment proxy,equal,gap_pp,25.101401720222807
+US payment proxy,equal,minimum_pp,68.26517858728582
+US payment proxy,equal,weighted_pv_visits,612.4179154088646
+US payment proxy,equal,pv_capex,50.28510264997481
+US payment proxy,equal,npv,23.205047199088956
+US payment proxy,equal,break_even,0.08212964368204254
+US payment proxy,equal,final3_coverage_pp,82.7021808537562
+US payment proxy,equal,final3_gap_pp,26.779927379960487
+US payment proxy,equal,final3_minimum_pp,67.93894050111233
+US payment proxy,equal,negative_npv_pct,0.0
+US payment proxy,equal,npv_p10,21.715795954009096
+US payment proxy,equal,npv_p90,24.735008242360635
+US payment proxy,financial_lp,coverage_pp,83.73436901549431
+US payment proxy,financial_lp,gap_pp,20.08081372947563
+US payment proxy,financial_lp,minimum_pp,75.13952283781195
+US payment proxy,financial_lp,weighted_pv_visits,760.8157000055264
+US payment proxy,financial_lp,pv_capex,50.28510264997481
+US payment proxy,financial_lp,npv,41.01278135068837
+US payment proxy,financial_lp,break_even,0.06611935426212602
+US payment proxy,financial_lp,final3_coverage_pp,82.32645966483335
+US payment proxy,financial_lp,final3_gap_pp,17.947475774924946
+US payment proxy,financial_lp,final3_minimum_pp,75.91606095004477
+US payment proxy,financial_lp,negative_npv_pct,0.0
+US payment proxy,financial_lp,npv_p10,38.77607952691568
+US payment proxy,financial_lp,npv_p90,43.5315645936643
+US payment proxy,financial_ppo,coverage_pp,84.5201622623575
+US payment proxy,financial_ppo,gap_pp,31.94349677802387
+US payment proxy,financial_ppo,minimum_pp,60.421586200879325
+US payment proxy,financial_ppo,weighted_pv_visits,633.9814470608819
+US payment proxy,financial_ppo,pv_capex,50.28510264997481
+US payment proxy,financial_ppo,npv,25.792670997331015
+US payment proxy,financial_ppo,break_even,0.07947824922185202
+US payment proxy,financial_ppo,final3_coverage_pp,83.15005528790118
+US payment proxy,financial_ppo,final3_gap_pp,33.956799265194505
+US payment proxy,financial_ppo,final3_minimum_pp,58.2581769180653
+US payment proxy,financial_ppo,negative_npv_pct,0.0
+US payment proxy,financial_ppo,npv_p10,21.55802894497728
+US payment proxy,financial_ppo,npv_p90,30.114813384035596
+US payment proxy,balanced_ppo,coverage_pp,84.50361698354197
+US payment proxy,balanced_ppo,gap_pp,30.727658828397274
+US payment proxy,balanced_ppo,minimum_pp,61.47121402825708
+US payment proxy,balanced_ppo,weighted_pv_visits,645.0532453558309
+US payment proxy,balanced_ppo,pv_capex,50.28510264997481
+US payment proxy,balanced_ppo,npv,27.121286792724902
+US payment proxy,balanced_ppo,break_even,0.07809412813049732
+US payment proxy,balanced_ppo,final3_coverage_pp,83.12662047773263
+US payment proxy,balanced_ppo,final3_gap_pp,31.962882276141066
+US payment proxy,balanced_ppo,final3_minimum_pp,59.95290504219283
+US payment proxy,balanced_ppo,negative_npv_pct,0.0
+US payment proxy,balanced_ppo,npv_p10,23.095273698051436
+US payment proxy,balanced_ppo,npv_p90,31.2353318092378
+joint economic stress,standard_ppo,coverage_pp,82.46379303926815
+joint economic stress,standard_ppo,gap_pp,28.123001272692857
+joint economic stress,standard_ppo,minimum_pp,65.17175362436728
+joint economic stress,standard_ppo,weighted_pv_visits,339.38093650901806
+joint economic stress,standard_ppo,pv_capex,50.28510264997481
+joint economic stress,standard_ppo,npv,-19.740818364163175
+joint economic stress,standard_ppo,break_even,0.15083999119263075
+joint economic stress,standard_ppo,final3_coverage_pp,79.50292215553063
+joint economic stress,standard_ppo,final3_gap_pp,30.087324209907525
+joint economic stress,standard_ppo,final3_minimum_pp,63.9182940155554
+joint economic stress,standard_ppo,negative_npv_pct,100.0
+joint economic stress,standard_ppo,npv_p10,-26.829546882361274
+joint economic stress,standard_ppo,npv_p90,-16.24425303519815
+joint economic stress,minimum_ppo,coverage_pp,82.9252176380216
+joint economic stress,minimum_ppo,gap_pp,30.121293697398375
+joint economic stress,minimum_ppo,minimum_pp,62.71166323992522
+joint economic stress,minimum_ppo,weighted_pv_visits,371.1947322525869
+joint economic stress,minimum_ppo,pv_capex,50.28510264997481
+joint economic stress,minimum_ppo,npv,-16.87757674724198
+joint economic stress,minimum_ppo,break_even,0.13573002064505274
+joint economic stress,minimum_ppo,final3_coverage_pp,80.48934097256502
+joint economic stress,minimum_ppo,final3_gap_pp,31.303630964161755
+joint economic stress,minimum_ppo,final3_minimum_pp,61.47662453730353
+joint economic stress,minimum_ppo,negative_npv_pct,100.0
+joint economic stress,minimum_ppo,npv_p10,-18.93390612807263
+joint economic stress,minimum_ppo,npv_p90,-14.98597357134461
+joint economic stress,priority,coverage_pp,82.50838838015957
+joint economic stress,priority,gap_pp,18.358669544656202
+joint economic stress,priority,minimum_pp,72.607658044916
+joint economic stress,priority,weighted_pv_visits,341.02350174737455
+joint economic stress,priority,pv_capex,50.28510264997481
+joint economic stress,priority,npv,-19.592987492711096
+joint economic stress,priority,break_even,0.1475914590376315
+joint economic stress,priority,final3_coverage_pp,79.98209391499915
+joint economic stress,priority,final3_gap_pp,15.297431852958713
+joint economic stress,priority,final3_minimum_pp,73.20053164151736
+joint economic stress,priority,negative_npv_pct,100.0
+joint economic stress,priority,npv_p10,-20.823492965289564
+joint economic stress,priority,npv_p90,-18.392143074709683
+joint economic stress,equal,coverage_pp,82.89419160275978
+joint economic stress,equal,gap_pp,25.475493082158476
+joint economic stress,equal,minimum_pp,65.9174874979615
+joint economic stress,equal,weighted_pv_visits,368.64949410667396
+joint economic stress,equal,pv_capex,50.28510264997481
+joint economic stress,equal,npv,-17.106648180374144
+joint economic stress,equal,break_even,0.13645288089444246
+joint economic stress,equal,final3_coverage_pp,80.46093030325287
+joint economic stress,equal,final3_gap_pp,25.45102714314189
+joint economic stress,equal,final3_minimum_pp,64.62294717879186
+joint economic stress,equal,negative_npv_pct,100.0
+joint economic stress,equal,npv_p10,-17.95600380899978
+joint economic stress,equal,npv_p90,-16.357368712460776
+joint economic stress,financial_lp,coverage_pp,83.48261613862837
+joint economic stress,financial_lp,gap_pp,39.99364840972979
+joint economic stress,financial_lp,minimum_pp,55.03353683626813
+joint economic stress,financial_lp,weighted_pv_visits,410.83110335624224
+joint economic stress,financial_lp,pv_capex,50.28510264997481
+joint economic stress,financial_lp,npv,-13.31030334791301
+joint economic stress,financial_lp,break_even,0.12270335080846291
+joint economic stress,financial_lp,final3_coverage_pp,81.7244628130214
+joint economic stress,financial_lp,final3_gap_pp,45.44748647108916
+joint economic stress,financial_lp,final3_minimum_pp,49.75819005787485
+joint economic stress,financial_lp,negative_npv_pct,100.0
+joint economic stress,financial_lp,npv_p10,-15.695159126694598
+joint economic stress,financial_lp,npv_p90,-11.033512969964065
+joint economic stress,financial_ppo,coverage_pp,83.4227519196015
+joint economic stress,financial_ppo,gap_pp,39.8421155655774
+joint economic stress,financial_ppo,minimum_pp,54.3285763087762
+joint economic stress,financial_ppo,weighted_pv_visits,406.1822672864184
+joint economic stress,financial_ppo,pv_capex,50.28510264997481
+joint economic stress,financial_ppo,npv,-13.728698594197146
+joint economic stress,financial_ppo,break_even,0.1239783464600116
+joint economic stress,financial_ppo,final3_coverage_pp,81.52295550360964
+joint economic stress,financial_ppo,final3_gap_pp,45.65144145694036
+joint economic stress,financial_ppo,final3_minimum_pp,48.530178720674655
+joint economic stress,financial_ppo,negative_npv_pct,100.0
+joint economic stress,financial_ppo,npv_p10,-15.627485026317013
+joint economic stress,financial_ppo,npv_p90,-12.138500929749153
+joint economic stress,balanced_ppo,coverage_pp,83.42347506485184
+joint economic stress,balanced_ppo,gap_pp,39.844222016839126
+joint economic stress,balanced_ppo,minimum_pp,54.3457822087629
+joint economic stress,balanced_ppo,weighted_pv_visits,406.2456397440721
+joint economic stress,balanced_ppo,pv_capex,50.28510264997481
+joint economic stress,balanced_ppo,npv,-13.722995073008317
+joint economic stress,balanced_ppo,break_even,0.12396111387910742
+joint economic stress,balanced_ppo,final3_coverage_pp,81.52557866228699
+joint economic stress,balanced_ppo,final3_gap_pp,45.653681500927604
+joint economic stress,balanced_ppo,final3_minimum_pp,48.560203846887674
+joint economic stress,balanced_ppo,negative_npv_pct,100.0
+joint economic stress,balanced_ppo,npv_p10,-15.624002529460325
+joint economic stress,balanced_ppo,npv_p90,-12.13501754680367

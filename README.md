@@ -372,3 +372,9 @@ and none recovers capital over the six-quarter replay at an assumed
 
 Offline replay: python -m src.finance --verify and
 python scripts/finance_figure.py --verify.
+
+## International transfer and commercial diligence
+
+The Australian AIHW chart-based workload scenario tests frozen policies in a third country on 17,664 new matched trajectories. Financial PPO gains 11.08 synthetic NPV units vs standard PPO (95% interval 5.21 to 20.33), but the financial LP gains another 1.85. All forced-spend methods lose capital across every simulated path under joint price inflation and margin compression. [Investment committee interpretation](docs/commercial-diligence.md) triangulates the mechanism with separate SEC and ASX issuer disclosures, without claiming real company-level prediction. [Australian protocol](docs/australia-protocol.md) explains approximate annual chart values and interpolation.
+
+Offline replay: python -m src.australia --verify.
