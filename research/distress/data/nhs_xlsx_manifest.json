@@ -1,0 +1,56 @@
+[
+  {
+    "file": "nhs_2026_q2.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/NHS-organisations-in-England-Quarter-2-2026-27-Overnight.xlsx",
+    "bytes": 137980,
+    "sha256": "d83cc1a9e4f5e84c812013ea8ca9aaa4804761d3f0dabcdff60889b6deed7a45"
+  },
+  {
+    "file": "nhs_2026_q1.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/NHS-organisations-in-England-Quarter-1-2026-27-Overnight-revised.xlsx",
+    "bytes": 141629,
+    "sha256": "82ca5ffed6d277c5fa7586c742d2cbabae2d3adcb1306e243dbb016b85efeffb"
+  },
+  {
+    "file": "nhs_2025_q4.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Beds-Open-Overnight-Web_File-Q4-2025-26.xlsx",
+    "bytes": 141234,
+    "sha256": "6be516436644adbff1f3f3ead64df1c33e62bfc5559daeb7fc4a7eeafad845e7"
+  },
+  {
+    "file": "nhs_2025_q3.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Beds-Open-Overnight-Web_File-Q3-2025-26.xlsx",
+    "bytes": 143230,
+    "sha256": "cd6e7b001243d652d046715b11615f9ac0ca0c5b58f15d2c7149c3884bf61527"
+  },
+  {
+    "file": "nhs_2025_q2.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Beds-Open-Overnight-Web_File-Q2-2025-26.xlsx",
+    "bytes": 136790,
+    "sha256": "466336afe00cde2c67eed898d5163c861b5d0f0a85bda49467229a863fd2fe2b"
+  },
+  {
+    "file": "nhs_2025_q1.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Beds-Open-Overnight-Web_File-Q1-2025-26-revised.xlsx",
+    "bytes": 136697,
+    "sha256": "d104ef32c376d379b55d740c31bc5e5692af6cb60a073a233170e0f53716b5f1"
+  },
+  {
+    "file": "nhs_2024_q4.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/05/Beds-Open-Overnight-Web_File-Q4-2024-25.xlsx",
+    "bytes": 138912,
+    "sha256": "b46bc0379b52d2462de779b17bb679db0c08cc0a8960e43c6dd06ee4481dc7b8"
+  },
+  {
+    "file": "nhs_2024_q3.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Beds-Open-Overnight-Web_File-Q3-2024-25-revised.xlsx",
+    "bytes": 137557,
+    "sha256": "af3f561ce0d0d87bbdce5f58dced1e32c16485c4727ccad51bdc7a10906d349f"
+  },
+  {
+    "file": "nhs_2024_q2.xlsx",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2024/11/Beds-Open-Overnight-Web_File-Q2-2024-25.xlsx",
+    "bytes": 136318,
+    "sha256": "a049f5469d0be4c2794b231b8a986780ceee24e723939ed3f308ae077c99a281"
+  }
+]

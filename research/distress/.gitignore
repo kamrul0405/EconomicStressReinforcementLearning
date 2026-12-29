@@ -10,3 +10,5 @@ results/attrition.csv
 results/quality_pairs.csv
 results/quality_measures.csv
 __pycache__/
+data/*.xlsx
+results/nhs_beds_panel.csv

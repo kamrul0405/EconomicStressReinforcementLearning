@@ -1,0 +1,14 @@
+[
+  {
+    "file": "nhs_available.csv",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2024/09/KH03-Available-Overnight-only.csv",
+    "bytes": 2026852,
+    "sha256": "de58388b736d555b122a764cbad79524d27476fe50a4071f85e8ce19a7fd1147"
+  },
+  {
+    "file": "nhs_occupied.csv",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2024/09/KH03-Occupied-Overnight-only.csv",
+    "bytes": 2094637,
+    "sha256": "d00891eacbee972fd8def2e43dda4a2e01e37af20b957a395e1b386aa84a8bc6"
+  }
+]

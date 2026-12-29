@@ -1,0 +1,19 @@
+{
+  "algorithm": "clipped categorical PPO",
+  "seeds": [
+    21,
+    42,
+    63,
+    84,
+    105
+  ],
+  "rollouts": 8190,
+  "updates": 274,
+  "active_per_fit": 7854210,
+  "active_total": 78542100,
+  "clip": 0.2,
+  "gae_lambda": 0.95,
+  "entropy": 0.005,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_kernel_seconds": 0.07207904000000001
+}
