@@ -1,0 +1,281 @@
+case,method,metric,mean
+base,standard_ppo,coverage_pp,81.13584797602243
+base,standard_ppo,gap_pp,34.56800900332671
+base,standard_ppo,minimum_pp,61.114145563364524
+base,standard_ppo,weighted_pv_visits,472.218262567303
+base,standard_ppo,pv_capex,50.28510264997481
+base,standard_ppo,npv,6.381088858101558
+base,standard_ppo,break_even,0.11016258766558393
+base,standard_ppo,final3_coverage_pp,80.40358404012076
+base,standard_ppo,final3_gap_pp,35.95212002631409
+base,standard_ppo,final3_minimum_pp,60.99581209705893
+base,minimum_ppo,coverage_pp,81.18340419342572
+base,minimum_ppo,gap_pp,38.179477293935165
+base,minimum_ppo,minimum_pp,58.63796193329811
+base,minimum_ppo,weighted_pv_visits,406.1988098437184
+base,minimum_ppo,pv_capex,50.28510264997481
+base,minimum_ppo,npv,-1.5412454687285986
+base,minimum_ppo,break_even,0.126867671800469
+base,minimum_ppo,final3_coverage_pp,80.56606075282336
+base,minimum_ppo,final3_gap_pp,41.47186466211068
+base,minimum_ppo,final3_minimum_pp,56.68639342822579
+base,priority,coverage_pp,80.74134269362227
+base,priority,gap_pp,20.800362299060744
+base,priority,minimum_pp,69.60467696018813
+base,priority,weighted_pv_visits,625.6740567742271
+base,priority,pv_capex,50.28510264997481
+base,priority,npv,24.79578416293245
+base,priority,break_even,0.08042390364248135
+base,priority,final3_coverage_pp,80.35021995429891
+base,priority,final3_gap_pp,15.077319241635802
+base,priority,final3_minimum_pp,73.12619945212951
+base,equal,coverage_pp,81.66632313036393
+base,equal,gap_pp,32.595081598019874
+base,equal,minimum_pp,61.90057621365507
+base,equal,weighted_pv_visits,468.3003005426448
+base,equal,pv_capex,50.28510264997481
+base,equal,npv,5.910933415142575
+base,equal,break_even,0.10740119775537127
+base,equal,final3_coverage_pp,81.87829058119625
+base,equal,final3_gap_pp,31.627236750951926
+base,equal,final3_minimum_pp,62.41460648486136
+base,financial_lp,coverage_pp,80.75772903361694
+base,financial_lp,gap_pp,21.352897450347477
+base,financial_lp,minimum_pp,69.22423308975667
+base,financial_lp,weighted_pv_visits,666.0480866622322
+base,financial_lp,pv_capex,50.28510264997481
+base,financial_lp,npv,29.64066774949306
+base,financial_lp,break_even,0.07553674555666315
+base,financial_lp,final3_coverage_pp,80.13578594745547
+base,financial_lp,final3_gap_pp,17.39999832393308
+base,financial_lp,final3_minimum_pp,71.71765372648622
+base,financial_ppo,coverage_pp,80.69106761914466
+base,financial_ppo,gap_pp,20.995921870931067
+base,financial_ppo,minimum_pp,69.2310514414378
+base,financial_ppo,weighted_pv_visits,648.3536140560981
+base,financial_ppo,pv_capex,50.28510264997481
+base,financial_ppo,npv,27.517331036756975
+base,financial_ppo,break_even,0.0776011014115919
+base,financial_ppo,final3_coverage_pp,80.01154439679549
+base,financial_ppo,final3_gap_pp,16.16937581192178
+base,financial_ppo,final3_minimum_pp,71.73750148437239
+base,balanced_ppo,coverage_pp,80.70389340968366
+base,balanced_ppo,gap_pp,20.865828600414446
+base,balanced_ppo,minimum_pp,69.34613464479439
+base,balanced_ppo,weighted_pv_visits,647.8533783866633
+base,balanced_ppo,pv_capex,50.28510264997481
+base,balanced_ppo,npv,27.45730275642479
+base,balanced_ppo,break_even,0.07766052912554444
+base,balanced_ppo,final3_coverage_pp,80.0352293092656
+base,balanced_ppo,final3_gap_pp,15.763886321738806
+base,balanced_ppo,final3_minimum_pp,72.04743831738188
+capex inflation,standard_ppo,coverage_pp,80.15707859749014
+capex inflation,standard_ppo,gap_pp,33.78346752467686
+capex inflation,standard_ppo,minimum_pp,60.27845997588027
+capex inflation,standard_ppo,weighted_pv_visits,387.6975995949948
+capex inflation,standard_ppo,pv_capex,50.28510264997481
+capex inflation,standard_ppo,npv,-3.7613906985754246
+capex inflation,standard_ppo,break_even,0.13243176131968207
+capex inflation,standard_ppo,final3_coverage_pp,79.01781170582584
+capex inflation,standard_ppo,final3_gap_pp,34.822116463666184
+capex inflation,standard_ppo,final3_minimum_pp,59.56982503293905
+capex inflation,minimum_ppo,coverage_pp,80.32872833876202
+capex inflation,minimum_ppo,gap_pp,37.52908252643058
+capex inflation,minimum_ppo,minimum_pp,58.04604910196218
+capex inflation,minimum_ppo,weighted_pv_visits,331.74184533483094
+capex inflation,minimum_ppo,pv_capex,50.28510264997481
+capex inflation,minimum_ppo,npv,-10.476081209795094
+capex inflation,minimum_ppo,break_even,0.15363914253833777
+capex inflation,minimum_ppo,final3_coverage_pp,79.3989191683025
+capex inflation,minimum_ppo,final3_gap_pp,40.79371261080598
+capex inflation,minimum_ppo,final3_minimum_pp,55.64895894081351
+capex inflation,priority,coverage_pp,79.52328206427373
+capex inflation,priority,gap_pp,22.029077695326656
+capex inflation,priority,minimum_pp,67.55526021509884
+capex inflation,priority,weighted_pv_visits,506.8951653313499
+capex inflation,priority,pv_capex,50.28510264997481
+capex inflation,priority,npv,10.54231718978718
+capex inflation,priority,break_even,0.09926876529355413
+capex inflation,priority,final3_coverage_pp,78.14024685024292
+capex inflation,priority,final3_gap_pp,15.49025761771317
+capex inflation,priority,final3_minimum_pp,70.41844719256446
+capex inflation,equal,coverage_pp,80.35609942090672
+capex inflation,equal,gap_pp,32.61327388408854
+capex inflation,equal,minimum_pp,60.76609313987785
+capex inflation,equal,weighted_pv_visits,375.97765500604856
+capex inflation,equal,pv_capex,50.28510264997481
+capex inflation,equal,npv,-5.1677840492489775
+capex inflation,equal,break_even,0.13377316241308554
+capex inflation,equal,final3_coverage_pp,79.5715635144888
+capex inflation,equal,final3_gap_pp,31.45989547375304
+capex inflation,equal,final3_minimum_pp,60.45079312008912
+capex inflation,financial_lp,coverage_pp,79.59329642171824
+capex inflation,financial_lp,gap_pp,22.094996734213336
+capex inflation,financial_lp,minimum_pp,67.48460565556027
+capex inflation,financial_lp,weighted_pv_visits,533.1731016972789
+capex inflation,financial_lp,pv_capex,50.28510264997481
+capex inflation,financial_lp,npv,13.69566955369866
+capex inflation,financial_lp,break_even,0.09436117151247966
+capex inflation,financial_lp,final3_coverage_pp,78.11307157635004
+capex inflation,financial_lp,final3_gap_pp,15.91773483269441
+capex inflation,financial_lp,final3_minimum_pp,69.98678033386064
+capex inflation,financial_ppo,coverage_pp,79.53767761622726
+capex inflation,financial_ppo,gap_pp,22.08071564725572
+capex inflation,financial_ppo,minimum_pp,67.39373195570573
+capex inflation,financial_ppo,weighted_pv_visits,518.8409579959889
+capex inflation,financial_ppo,pv_capex,50.28510264997481
+capex inflation,financial_ppo,npv,11.975812309543873
+capex inflation,financial_ppo,break_even,0.09697165690555012
+capex inflation,financial_ppo,final3_coverage_pp,78.0076892547022
+capex inflation,financial_ppo,final3_gap_pp,15.552263206637045
+capex inflation,financial_ppo,final3_minimum_pp,69.79387004118134
+capex inflation,balanced_ppo,coverage_pp,79.54765961269854
+capex inflation,balanced_ppo,gap_pp,22.016887246581216
+capex inflation,balanced_ppo,minimum_pp,67.45850709886555
+capex inflation,balanced_ppo,weighted_pv_visits,518.435124861552
+capex inflation,balanced_ppo,pv_capex,50.28510264997481
+capex inflation,balanced_ppo,npv,11.927112333411447
+capex inflation,balanced_ppo,break_even,0.09704699736910295
+capex inflation,balanced_ppo,final3_coverage_pp,78.02561688072922
+capex inflation,balanced_ppo,final3_gap_pp,15.306441730387766
+capex inflation,balanced_ppo,final3_minimum_pp,70.02173660437882
+margin compression,standard_ppo,coverage_pp,81.13584797602243
+margin compression,standard_ppo,gap_pp,34.56800900332671
+margin compression,standard_ppo,minimum_pp,61.114145563364524
+margin compression,standard_ppo,weighted_pv_visits,472.218262567303
+margin compression,standard_ppo,pv_capex,50.28510264997481
+margin compression,standard_ppo,npv,-7.785459018917533
+margin compression,standard_ppo,break_even,0.11016258766558393
+margin compression,standard_ppo,final3_coverage_pp,80.40358404012076
+margin compression,standard_ppo,final3_gap_pp,35.95212002631409
+margin compression,standard_ppo,final3_minimum_pp,60.99581209705893
+margin compression,minimum_ppo,coverage_pp,81.18340419342572
+margin compression,minimum_ppo,gap_pp,38.179477293935165
+margin compression,minimum_ppo,minimum_pp,58.63796193329811
+margin compression,minimum_ppo,weighted_pv_visits,406.1988098437184
+margin compression,minimum_ppo,pv_capex,50.28510264997481
+margin compression,minimum_ppo,npv,-13.72720976404015
+margin compression,minimum_ppo,break_even,0.126867671800469
+margin compression,minimum_ppo,final3_coverage_pp,80.56606075282336
+margin compression,minimum_ppo,final3_gap_pp,41.47186466211068
+margin compression,minimum_ppo,final3_minimum_pp,56.68639342822579
+margin compression,priority,coverage_pp,80.74134269362227
+margin compression,priority,gap_pp,20.800362299060744
+margin compression,priority,minimum_pp,69.60467696018813
+margin compression,priority,weighted_pv_visits,625.6740567742271
+margin compression,priority,pv_capex,50.28510264997481
+margin compression,priority,npv,6.025562459705635
+margin compression,priority,break_even,0.08042390364248135
+margin compression,priority,final3_coverage_pp,80.35021995429891
+margin compression,priority,final3_gap_pp,15.077319241635802
+margin compression,priority,final3_minimum_pp,73.12619945212951
+margin compression,equal,coverage_pp,81.66632313036393
+margin compression,equal,gap_pp,32.595081598019874
+margin compression,equal,minimum_pp,61.90057621365507
+margin compression,equal,weighted_pv_visits,468.3003005426448
+margin compression,equal,pv_capex,50.28510264997481
+margin compression,equal,npv,-8.13807560113677
+margin compression,equal,break_even,0.10740119775537127
+margin compression,equal,final3_coverage_pp,81.87829058119625
+margin compression,equal,final3_gap_pp,31.627236750951926
+margin compression,equal,final3_minimum_pp,62.41460648486136
+margin compression,financial_lp,coverage_pp,80.75772903361694
+margin compression,financial_lp,gap_pp,21.352897450347477
+margin compression,financial_lp,minimum_pp,69.22423308975667
+margin compression,financial_lp,weighted_pv_visits,666.0480866622322
+margin compression,financial_lp,pv_capex,50.28510264997481
+margin compression,financial_lp,npv,9.659225149626092
+margin compression,financial_lp,break_even,0.07553674555666315
+margin compression,financial_lp,final3_coverage_pp,80.13578594745547
+margin compression,financial_lp,final3_gap_pp,17.39999832393308
+margin compression,financial_lp,final3_minimum_pp,71.71765372648622
+margin compression,financial_ppo,coverage_pp,80.69106761914466
+margin compression,financial_ppo,gap_pp,20.995921870931067
+margin compression,financial_ppo,minimum_pp,69.2310514414378
+margin compression,financial_ppo,weighted_pv_visits,648.3536140560981
+margin compression,financial_ppo,pv_capex,50.28510264997481
+margin compression,financial_ppo,npv,8.06672261507403
+margin compression,financial_ppo,break_even,0.0776011014115919
+margin compression,financial_ppo,final3_coverage_pp,80.01154439679549
+margin compression,financial_ppo,final3_gap_pp,16.16937581192178
+margin compression,financial_ppo,final3_minimum_pp,71.73750148437239
+margin compression,balanced_ppo,coverage_pp,80.70389340968366
+margin compression,balanced_ppo,gap_pp,20.865828600414446
+margin compression,balanced_ppo,minimum_pp,69.34613464479439
+margin compression,balanced_ppo,weighted_pv_visits,647.8533783866633
+margin compression,balanced_ppo,pv_capex,50.28510264997481
+margin compression,balanced_ppo,npv,8.02170140482489
+margin compression,balanced_ppo,break_even,0.07766052912554444
+margin compression,balanced_ppo,final3_coverage_pp,80.0352293092656
+margin compression,balanced_ppo,final3_gap_pp,15.763886321738806
+margin compression,balanced_ppo,final3_minimum_pp,72.04743831738188
+RadNet 2025Q2-2026Q3,standard_ppo,coverage_pp,73.1111806679888
+RadNet 2025Q2-2026Q3,standard_ppo,gap_pp,38.349842831401695
+RadNet 2025Q2-2026Q3,standard_ppo,minimum_pp,50.922175608038216
+RadNet 2025Q2-2026Q3,standard_ppo,weighted_pv_visits,60.52446043716863
+RadNet 2025Q2-2026Q3,standard_ppo,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,standard_ppo,npv,-9.90100871385906
+RadNet 2025Q2-2026Q3,standard_ppo,break_even,0.2883198353851696
+RadNet 2025Q2-2026Q3,standard_ppo,final3_coverage_pp,70.80156336591288
+RadNet 2025Q2-2026Q3,standard_ppo,final3_gap_pp,39.80606558600507
+RadNet 2025Q2-2026Q3,standard_ppo,final3_minimum_pp,48.22583862992125
+RadNet 2025Q2-2026Q3,minimum_ppo,coverage_pp,73.22540362815448
+RadNet 2025Q2-2026Q3,minimum_ppo,gap_pp,39.551445624612334
+RadNet 2025Q2-2026Q3,minimum_ppo,minimum_pp,50.21083364974046
+RadNet 2025Q2-2026Q3,minimum_ppo,weighted_pv_visits,53.93003230002339
+RadNet 2025Q2-2026Q3,minimum_ppo,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,minimum_ppo,npv,-10.692340090316486
+RadNet 2025Q2-2026Q3,minimum_ppo,break_even,0.3253430967164444
+RadNet 2025Q2-2026Q3,minimum_ppo,final3_coverage_pp,70.96688492188136
+RadNet 2025Q2-2026Q3,minimum_ppo,final3_gap_pp,41.405112366489675
+RadNet 2025Q2-2026Q3,minimum_ppo,final3_minimum_pp,47.251126985248746
+RadNet 2025Q2-2026Q3,priority,coverage_pp,72.75260974129021
+RadNet 2025Q2-2026Q3,priority,gap_pp,32.8513604241979
+RadNet 2025Q2-2026Q3,priority,minimum_pp,54.44348949069367
+RadNet 2025Q2-2026Q3,priority,weighted_pv_visits,78.29155653246951
+RadNet 2025Q2-2026Q3,priority,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,priority,npv,-7.7689571824229535
+RadNet 2025Q2-2026Q3,priority,break_even,0.21966598280484084
+RadNet 2025Q2-2026Q3,priority,final3_coverage_pp,70.30617180556436
+RadNet 2025Q2-2026Q3,priority,final3_gap_pp,32.22176591444306
+RadNet 2025Q2-2026Q3,priority,final3_minimum_pp,52.807058152406874
+RadNet 2025Q2-2026Q3,equal,coverage_pp,73.16706337832282
+RadNet 2025Q2-2026Q3,equal,gap_pp,38.184497142878186
+RadNet 2025Q2-2026Q3,equal,minimum_pp,51.12802951861789
+RadNet 2025Q2-2026Q3,equal,weighted_pv_visits,56.89239480479332
+RadNet 2025Q2-2026Q3,equal,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,equal,npv,-10.336856589744096
+RadNet 2025Q2-2026Q3,equal,break_even,0.30188286090832295
+RadNet 2025Q2-2026Q3,equal,final3_coverage_pp,70.88732394546858
+RadNet 2025Q2-2026Q3,equal,final3_gap_pp,39.42999186584295
+RadNet 2025Q2-2026Q3,equal,final3_minimum_pp,48.511391598066766
+RadNet 2025Q2-2026Q3,financial_lp,coverage_pp,72.83923127355192
+RadNet 2025Q2-2026Q3,financial_lp,gap_pp,33.077455322975595
+RadNet 2025Q2-2026Q3,financial_lp,minimum_pp,54.218046538175486
+RadNet 2025Q2-2026Q3,financial_lp,weighted_pv_visits,80.20299279542505
+RadNet 2025Q2-2026Q3,financial_lp,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,financial_lp,npv,-7.53958483086829
+RadNet 2025Q2-2026Q3,financial_lp,break_even,0.21433129559593683
+RadNet 2025Q2-2026Q3,financial_lp,final3_coverage_pp,70.41848461170802
+RadNet 2025Q2-2026Q3,financial_lp,final3_gap_pp,32.3791588515356
+RadNet 2025Q2-2026Q3,financial_lp,final3_minimum_pp,52.647786216573216
+RadNet 2025Q2-2026Q3,financial_ppo,coverage_pp,72.81413146328404
+RadNet 2025Q2-2026Q3,financial_ppo,gap_pp,33.14471813720816
+RadNet 2025Q2-2026Q3,financial_ppo,minimum_pp,54.26844247881701
+RadNet 2025Q2-2026Q3,financial_ppo,weighted_pv_visits,78.18001426670546
+RadNet 2025Q2-2026Q3,financial_ppo,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,financial_ppo,npv,-7.782342254314642
+RadNet 2025Q2-2026Q3,financial_ppo,break_even,0.2198927867902969
+RadNet 2025Q2-2026Q3,financial_ppo,final3_coverage_pp,70.382297862565
+RadNet 2025Q2-2026Q3,financial_ppo,final3_gap_pp,32.482998470272655
+RadNet 2025Q2-2026Q3,financial_ppo,final3_minimum_pp,52.71504867785643
+RadNet 2025Q2-2026Q3,balanced_ppo,coverage_pp,72.81802736136083
+RadNet 2025Q2-2026Q3,balanced_ppo,gap_pp,33.17319948626898
+RadNet 2025Q2-2026Q3,balanced_ppo,minimum_pp,54.2405101768381
+RadNet 2025Q2-2026Q3,balanced_ppo,weighted_pv_visits,78.11605199295961
+RadNet 2025Q2-2026Q3,balanced_ppo,pv_capex,17.163943966319295
+RadNet 2025Q2-2026Q3,balanced_ppo,npv,-7.790017727164141
+RadNet 2025Q2-2026Q3,balanced_ppo,break_even,0.22006939220557845
+RadNet 2025Q2-2026Q3,balanced_ppo,final3_coverage_pp,70.38778188537857
+RadNet 2025Q2-2026Q3,balanced_ppo,final3_gap_pp,32.51217449989431
+RadNet 2025Q2-2026Q3,balanced_ppo,final3_minimum_pp,52.68686779099443

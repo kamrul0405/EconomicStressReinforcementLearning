@@ -139,7 +139,7 @@ def train(gpu,cfg,intensity,seed,weight):
         for _ in range(gp.SPEC["epochs"]):
             ix=shuffle.permutation(n*h)
             for start in range(0,n*h,gp.SPEC["minibatch"]):
-                ids=ix[start:start+gp.SPEC["minibatch"]];_,g,_,_=gp.ppo_objective_gradient(par,F[ids],z[ids],old[ids],adv,gp.SPEC["clip"])
+                ids=ix[start:start+gp.SPEC["minibatch"]];_,g,_,_=gp.ppo_objective_gradient(par,F[ids],z[ids],old[ids],adv[ids],gp.SPEC["clip"])
                 g*=min(1.,gp.SPEC["max_grad_norm"]/(np.linalg.norm(g)+1e-12));step+=1
                 m=.9*m+.1*g;v=.999*v+.001*g*g
                 par+=lr*(m/(1-.9**step))/(np.sqrt(v/(1-.999**step))+1e-8)

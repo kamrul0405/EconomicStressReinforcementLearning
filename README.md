@@ -350,3 +350,25 @@ moved aside, then run python -m src.gpu_ppo. It checkpoints completed fits,
 refuses to overwrite a completed experiment, and runs GPU parity checks first.
 The additional implementation and reporting were AI-assisted; the author
 must review the method and evidence before submission.
+
+## Financial capital allocation: private-sector transfer
+
+RadNet's SEC-filed procedure disclosures (21.9 million four-modality
+procedures across 11 quarters) inform a new workload-transfer experiment
+and a payment-intensity scenario. Actual financial disclosures are reported
+separately; equipment prices and contribution are assumptions. Ten matched
+finance-objective PPO models complete 10.24 million RTX 5070 rollout
+transitions. The finance PPO improves historical-proxy NPV over earlier
+standard PPO by 2.12 synthetic units (95% interval 1.40 to 2.86) and minimum
+service fulfilment by 3.35 pp. However the price-aware LP is better on NPV,
+and none recovers capital over the six-quarter replay at an assumed
+0.12-unit contribution. These are not forecasts of RadNet's financials.
+
+![Private operator activity, reported financial ratios and simulated returns](figures/finance/finance.png)
+
+[Protocol](docs/finance-protocol.md) | [Results](docs/finance-results.md) |
+[Financial disclosures](data/radnet_financial_context.csv) |
+[Contribution sensitivity](results/finance/sensitivity.csv).
+
+Offline replay: python -m src.finance --verify and
+python scripts/finance_figure.py --verify.

@@ -13,3 +13,21 @@ The same hash-verified full extracts also supply the regional workload perturbat
 ## Three-year forward replay
 
 Use the 36 full provider–commissioner files via [2023–24](https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2023-24/), the 2024–25 source above, and [2025–26](https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2025-26/). The aggregate ICB activity/waiting-list dataset and national reconciliation table record both modalities, all 42 ICBs, all 36 periods, and SHA-256 links to original files. The original 504 echo rows for 2024–25 match exactly. The NHS England Open Government Licence attribution above applies. Run `python -m src.forward_data --fetch` to acquire missing archives and `python -m src.forward_data --verify` to reaggregate and compare from the listed hashes. No clinical validation or patient-level data.
+ 
+## RadNet capital investment transfer
+The RadNet tables record publicly disclosed factual aggregates extracted
+from the issuer's quarterly earnings releases filed with the US SEC
+(source URLs per row). Counts include wholly owned and joint venture
+centres, and aggregate growth includes acquisitions and new centre
+openings; not like-for-like demand growth. Q3 2026 totals independently
+cross-checked with the [September 2026 10-Q](https://www.sec.gov/Archives/edgar/data/790526/000162828026072345/rdnt-20260930.htm).
+The FY2024 payment mix is divided by selected modality procedure shares
+to generate dimensionless scenario weights. Coverage of payment and
+volume tables need not match; weights are not actual unit economics.
+The financial context CSV records the reported imaging-centre segment
+management figures from the Q4 releases; adjusted EBITDA and FCF are
+non-GAAP, with issuer-specific capex adjustments. FY2024 capex excludes
+equipment-sale proceeds, New Jersey Imaging Network capex and one-time
+lease buyouts according to the issuer; FY2025 management capex is not
+consolidated GAAP capex. These USD figures contextualise the experiment
+but do not calibrate actual company cash flows or prove causality.
