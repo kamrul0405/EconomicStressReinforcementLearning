@@ -1,0 +1,15 @@
+{
+  "updates": 400,
+  "rollout_paths": 2048,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "potential": "remaining discounted stationary cash flow of installed assets",
+  "discount_annual": 0.08,
+  "bootstrap_draws": 3000,
+  "bootstrap_seed": 197208
+}
