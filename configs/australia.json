@@ -1,0 +1,30 @@
+{
+  "base_year": "2019-20",
+  "last_year": "2024-25",
+  "horizon": 20,
+  "path_start": 290000,
+  "path_count": 256,
+  "bootstrap_seed": 82419,
+  "bootstrap_draws": 3000,
+  "margin": 0.12,
+  "cases": [
+    {
+      "name": "equal contribution",
+      "price_multiplier": 1,
+      "margin_multiplier": 1,
+      "weighting": "equal"
+    },
+    {
+      "name": "US payment proxy",
+      "price_multiplier": 1,
+      "margin_multiplier": 1,
+      "weighting": "proxy"
+    },
+    {
+      "name": "joint economic stress",
+      "price_multiplier": 1.25,
+      "margin_multiplier": 0.75,
+      "weighting": "equal"
+    }
+  ]
+}
