@@ -228,6 +228,10 @@ def main():
         subprocess.run([sys.executable, "-m", "src.gpu_search", "--verify"], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/gpu_search_figure.py", "--verify"], cwd=ROOT, check=True)
 
+    if (ROOT / "configs/gpu_ppo.json").is_file():
+        subprocess.run([sys.executable, "-m", "src.gpu_ppo", "--verify"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/gpu_ppo_figure.py", "--verify"], cwd=ROOT, check=True)
+
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,8 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "driver": "591.44",
+  "gpu_kernel_seconds_this_run": 0.4439247040000004,
+  "wall_seconds_this_run": 63.099929599964526,
+  "trained_fits": 10,
+  "transitions_all_fits": 20480000
+}

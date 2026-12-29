@@ -315,3 +315,38 @@ in the analysis environment and run python -m src.gpu_search on an NVIDIA
 OpenCL-capable machine from a fresh checkout with the existing GPU results
 moved aside. The training command refuses to overwrite existing outcomes.
 The new implementation and reporting were AI-assisted and require author review.
+
+## Extended actual PPO training with GPU rollouts
+
+The earlier CleanRL results remain unchanged. A separate clipped PPO trainer
+matches the five-feature CEM policy class, uses OpenCL GPU simulator rollouts
+and analytic NumPy gradient/critic updates, and completes 2.048 million
+transitions for each of ten fits (20.48 million total). Stochastic GPU/CPU
+rollout parity and finite-difference gradient checks passed. A fixed validation
+bank tracks learning; the last update is evaluated without test-set selection.
+
+![Long-run learning curves and matched held-out contrasts](figures/gpu_ppo/gpu_ppo.png)
+
+On 83,968 additional policy/scenario/path trajectories, the minimum-access
+shared PPO reduces nominal gap by 16.72 pp relative to coverage-only shared
+PPO, at 0.99 pp coverage cost (95% crossed interval 0.93 to 1.05); the upper
+coverage-cost bound still exceeds the one-point threshold. Under widened
+prices it gains 2.33 pp minimum access vs the earlier minimum neural PPO,
+with uncertain coverage loss. Simple priority remains a competitive reference.
+
+[Protocol](docs/gpu-ppo-protocol.md) | [Results](docs/gpu-ppo-results.md) |
+[Learning data](results/gpu_ppo/training.csv) | [Contrasts](results/gpu_ppo/contrasts.csv).
+
+Offline replay:
+
+~~~powershell
+python -m src.gpu_ppo --verify
+python scripts/gpu_ppo_figure.py --verify
+~~~
+
+Independent retraining: install requirements-gpu-search.txt in the analysis
+environment, use a fresh checkout with this experiment's existing outcomes
+moved aside, then run python -m src.gpu_ppo. It checkpoints completed fits,
+refuses to overwrite a completed experiment, and runs GPU parity checks first.
+The additional implementation and reporting were AI-assisted; the author
+must review the method and evidence before submission.
