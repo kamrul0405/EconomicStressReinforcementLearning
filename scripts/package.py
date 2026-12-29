@@ -18,7 +18,7 @@ def eligible(name):
         and path.parts[0] in {
             ".gitattributes", ".gitignore", "README.md", "configs", "data",
             "docs", "figures", "results", "scripts", "src", "tests", "vendor",
-            "requirements.txt", "requirements-analysis.txt", "requirements-replay.txt",
+            "requirements.txt", "requirements-analysis.txt", "requirements-replay.txt", "requirements-gpu-search.txt",
         }
         and not ACTOR.fullmatch(name)
         and not re.fullmatch(r"results/minimum/raw/minimum-[0-9]+\.npz", name)

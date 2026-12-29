@@ -1,5 +1,6 @@
 """GPU-accelerated CEM policy search; independent of the CleanRL trainer."""
 import argparse
+import csv
 import json
 import time
 from pathlib import Path
@@ -186,6 +187,23 @@ def main():
             for k,val in labels().items(): np.testing.assert_array_equal(z[k],val)
             v=z["outcomes"]; theta=z["coefficients"]
         if theta.shape!=(2,len(SEEDS),5) or not np.isfinite(theta).all(): raise ValueError("Invalid actors")
+        np.testing.assert_array_equal(np.load(OUT/"coefficients.npy",allow_pickle=False),theta)
+        with (OUT/"training.csv").open() as f:
+            log=list(csv.DictReader(f))
+        if len(log)!=len(SEEDS)*len(SPEC["weights"])*SPEC["iterations"]:
+            raise ValueError("Incomplete GPU training log")
+        for j,w in enumerate(SPEC["weights"]):
+            for k,seed in enumerate(SEEDS):
+                rows=[r for r in log if int(r["seed"])==seed and float(r["weight"])==w]
+                np.testing.assert_array_equal([int(r["iteration"]) for r in rows],np.arange(1,SPEC["iterations"]+1))
+                scores=np.array([float(r["best_score_pp"]) for r in rows])
+                if np.any(np.diff(scores)<0):raise ValueError("Nonmonotone incumbent")
+                final=rows[-1]
+                np.testing.assert_allclose([float(final[key]) for key in ("deficit","log_price","log_demand","interaction","deficit_squared")],theta[j,k],rtol=1e-7)
+                bank=shock_bank(np.arange(SPEC["train_start"]+k*SPEC["train_count"],
+                                         SPEC["train_start"]+(k+1)*SPEC["train_count"]),BASE)
+                cpu=simulate(BASE,bank,actor(theta[j,k])).mean(0)
+                np.testing.assert_allclose(cpu[0]+w*cpu[2],scores[-1],atol=.002,rtol=2e-5)
         # Verify frozen GPU-derived actors with CPU even in a weight-free ZIP.
         for i,case in enumerate(audit.SPEC["scenarios"]):
             cfg=dict(BASE,**case["overrides"]); bank=shock_bank(PATHS,cfg)

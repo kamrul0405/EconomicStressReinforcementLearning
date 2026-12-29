@@ -222,6 +222,12 @@ def main():
         subprocess.run([sys.executable, "-m", "src.decision_audit", "--verify", "--traces"], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/decision_audit_figure.py", "--verify"], cwd=ROOT, check=True)
 
+    if (ROOT / "configs/mpc.json").is_file():
+        subprocess.run([sys.executable, "-m", "src.mpc", "--verify", "--traces"], cwd=ROOT, check=True)
+    if (ROOT / "configs/gpu_search.json").is_file():
+        subprocess.run([sys.executable, "-m", "src.gpu_search", "--verify"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/gpu_search_figure.py", "--verify"], cwd=ROOT, check=True)
+
 
 if __name__ == "__main__":
     main()

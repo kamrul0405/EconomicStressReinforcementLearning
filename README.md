@@ -281,3 +281,37 @@ python scripts/decision_audit_figure.py --verify
 The frozen-actor full replay omits `--traces`. No new fits or changes to the
 prior coursework release are required. The additional research implementation
 and analysis were AI-assisted.
+
+## GPU-accelerated policy search and multi-period planning (exploratory)
+
+A five-coefficient, shared regional policy was trained using the cross-entropy
+method on the RTX 5070 through NVIDIA OpenCL. Ten fits screened 52.43 million
+candidate-path rollouts (repeated training evaluations, not independent
+paths). CPU simulation independently checked the GPU actor outputs.
+
+![GPU training and paired benchmark contrasts](figures/gpu_search/gpu_search.png)
+
+On a new 126,976-trajectory held-out test, minimum-access CEM and minimum-access
+PPO had similar measured coverage and uncertain differences in access. CEM
+reduced its gap by 15.73 pp relative to coverage-only CEM at a 0.96 pp coverage
+cost, reinforcing the importance of objective design rather than PPO alone.
+A separate 13,824-trajectory experiment evaluates a four-quarter receding-
+horizon LP; its modest coverage gains do not always improve equity.
+
+[GPU protocol](docs/gpu-search-protocol.md) | [Planning protocol](docs/mpc-protocol.md) |
+[Results and limitations](docs/gpu-search-results.md) | [GPU training log](results/gpu_search/training.csv) |
+[GPU contrasts](results/gpu_search/contrasts.csv) | [MPC contrasts](results/mpc/contrasts.csv).
+
+Offline replay does not need a GPU:
+
+~~~powershell
+python -m src.gpu_search --verify
+python -m src.mpc --verify --traces
+python scripts/gpu_search_figure.py --verify
+~~~
+
+For an independent GPU retraining run, install requirements-gpu-search.txt
+in the analysis environment and run python -m src.gpu_search on an NVIDIA
+OpenCL-capable machine from a fresh checkout with the existing GPU results
+moved aside. The training command refuses to overwrite existing outcomes.
+The new implementation and reporting were AI-assisted and require author review.
