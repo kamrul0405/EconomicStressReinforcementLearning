@@ -238,6 +238,7 @@ def main():
 
     if (ROOT / "configs/australia.json").is_file():
         subprocess.run([sys.executable, "-m", "src.australia", "--verify"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/commercial_figure.py", "--verify"], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":
