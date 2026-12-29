@@ -244,6 +244,11 @@ def main():
         subprocess.run([sys.executable, "-m", "src.financial_forecast", "--verify"], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/financial_forecast_figure.py", "--verify"], cwd=ROOT, check=True)
 
+    if (ROOT / "configs/timing.json").is_file():
+        for module in ("timing", "timing_explore", "timing_shaping", "timing_doubleq", "timing_belief", "timing_capital", "timing_health"):
+            subprocess.run([sys.executable, "-m", "src." + module, "--verify"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/timing_figure.py", "--verify"], cwd=ROOT, check=True)
+
 
 if __name__ == "__main__":
     main()

@@ -388,3 +388,11 @@ Offline replay: python -m src.australia --verify.
 Seven sequential retrospective quarterly nowcasts use only prior SEC filing-vintage inputs, with simple seasonal and growth-momentum benchmarks. A reported-center-footprint/productivity and capital-cash-flow bridge achieves 3.75% revenue MAPE, 11.14% adjusted EBITDA MAPE and 14.65% cash PPE spend MAPE, versus 3.00%, 14.74% and 19.85% for momentum. Acquisition cash spending remains difficult to forecast. The test does not estimate stock prices or establish that RL forecasts company performance. The Q4 2026 forecast is locked on 29 December 2026 before results publication. [Protocol](docs/financial-forecast-protocol.md) | [Analyst memo](docs/investment-memo.md) | [Locked forecast](results/financial_forecast/locked_2026Q4.csv).
 
 ![Financial forecast and capital deployment backcheck](figures/financial_forecast/forecast.png)
+
+## Learning when to commit irreversible capital
+
+Mechanistic extension: identical current cash economics and stationary regime frequencies, different persistence. 60 policies, 786.432m GPU-simulated active transitions (RTX 5070; CPU tabular updates); exact Bellman and transparent standalone-project benchmarks. Exploring-start Double Q recovers 99.3% of known-context optimum, while PPO initial recovery of decisive wait/invest switches is only 13.8% (exploring starts 51.5%, shaping 14.6%, Double Q exploring 76.9%). At high persistence, 0.169 NPV timing premium even at identical five-unit spend and 0.461 additional abandonment value. Misclassification of duration costs 1.278 units vs true DP when persistent demand is assumed iid. History-aware value learning approaches Bayesian history-only optimum. Same-spend timing modestly improves simulated service fulfilment, while financial abandonment lowers it. These are controlled, hypothetical insights, not measured company returns/alpha. [Results and protocols](docs/timing-results.md).
+
+![Mechanistic investment timing](figures/timing/mechanism.png)
+
+![Capital underwriting and secondary healthcare outcomes](figures/timing/capital_edge.png)

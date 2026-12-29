@@ -10,6 +10,44 @@ capex, debt cost, and acquisition spending. The research combines a
 controlled sequential allocation model with a separate first-vintage
 financial underwriting backcheck of RadNet.
 
+### Mechanistic edge: duration, optionality and information
+
+Control the current snapshot and stationary long-run regime distribution;
+change only serial persistence. An identical state (quarter 1, one CT,
+no MRI, low-headroom regime, four capital units remaining) switches from
+invest to **wait** at persistence ~0.762. Highly persistent regimes show
+0.169 synthetic NPV units of timing/selection value even with exactly
+five nominal capital units committed, and another 0.461 from the option
+not to spend. Independent regimes show zero fixed-spend timing premium.
+That is 3.38% and 9.22% of the five-unit budget respectively, not annualised
+returns or actual company value. The same learned policy with the regime
+mistakenly classified iid loses 1.278 NPV units versus exact optimal in
+the persistent context. The fifth unit of available capital has no value
+in the iid case, but 0.209 units of marginal NPV in the persistent case.
+
+Original PPO recovered only 13.8% of 78 decisive wait/invest reversals;
+matched-budget exploring starts improved this to 51.5%, while potential
+shaping alone achieved 14.6%. Full-context Double Q with exploring starts
+recovered 76.9% and averaged 1.825 NPV against the exact 1.839 optimum
+(99.3%); a transparent standalone NPV rule remains near-optimal here.
+History-aware Double Q with latent persistence averaged 1.689 against
+1.479 for reactive masked Double Q and 1.718 for a Bayesian model-aware
+history benchmark. The fully informed optimal 1.839 makes the prior
+value of perfect context information 0.121. These controlled results
+identify state coverage and information, not compute alone, as the
+relevant mechanisms. No claim of real security-market alpha.
+
+**Healthcare secondary outcome:** in the persistent matched scenarios,
+deadline timing raises simulated incremental opportunity fulfilment by
+0.33 percentage points at the same nominal spend (95% path bootstrap
+0.12 to 0.54). Abandonment increases NPV but lowers fulfilment by 11.32 pp
+(-11.69 to -10.95). Service is machine-equivalent incremental activity,
+not clinical success. Across seven actual RadNet quarters, selected
+procedure-growth correlation with group revenue growth is r=0.966,
+with adjusted EBITDA growth r=0.861; MRI+CT mix change versus EBITDA
+margin change is only r=0.180. This is descriptive small-sample
+triangulation; systemwide volume and consolidated financial scope differ.
+
 **Decision framework:** expand capacity when the present value of incremental
 cash contribution exceeds capital cost after realistic downside assumptions.
 If the hurdle is not met, defer or reconsider the project. Benchmark an
@@ -19,7 +57,8 @@ assuming model complexity creates value.
 ### What the RL research establishes (conditional simulations)
 | Evidence | Result | Commercial implication |
 |---|---|---|
-| NHS workload, 19.9m completed procedures | Equity gap −12.57pp; coverage −0.94pp (upper cost bound 1.22pp) | Relative procurement prices constrain utilisation and access. |
+| Controlled four-region synthetic experiment | Equity gap −12.57pp; coverage −0.94pp (upper cost bound 1.22pp) | Relative procurement prices constrain utilisation and access. |
+| NHS workload, 19.9m completed procedures | In pressure-ranked MRI chronological workload replay, +0.38pp coverage for the minimum-access reward vs the range reward; equity gains uncertain. | Real workload transfer does not establish clinical validation. |
 | US RadNet workload, 21.9m procedures | Finance PPO NPV +2.12 synthetic units versus standard PPO; finance LP 0.24 better | Optimise contribution and benchmark alternatives, not service volumes alone. |
 | Australian Medicare chart, 11 annual observations per modality | Finance PPO +11.08 units over standard PPO; LP 1.85 better; all forced-spend policies lose under joint 25% cost inflation/contribution compression | Negative downside case can warrant staging investment. |
 

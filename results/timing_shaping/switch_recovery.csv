@@ -1,0 +1,7 @@
+training,switch_type,states,full_pair_accuracy,masked_pair_accuracy
+unshaped,all,104,0.24038461538461542,0.0
+unshaped,wait-v-invest,78,0.13846153846153844,0.0
+exploring starts,all,104,0.55,0.0
+exploring starts,wait-v-invest,78,0.5153846153846153,0.0
+shaped,all,104,0.2480769230769231,0.0
+shaped,wait-v-invest,78,0.14615384615384616,0.0

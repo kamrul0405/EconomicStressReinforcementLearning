@@ -11,11 +11,13 @@ financials are contextual observations, not fitted marginal cash flows.
 
 ## Three markets and a quantitative challenge
 
-England: 19.9m ICB-assigned MRI/echo procedures over 36 months. Equity PPO
+Controlled synthetic four-region experiment: equity PPO
 narrows the synthetic access gap 12.57 pp for 0.94 pp coverage loss, with
 the upper 95% bound 1.22, so the joint target is unproven. Equal procurement
 prices reverse the loss with the same orders: cost structure can alter
-access without requiring a different policy.
+access without requiring a different policy. Separate NHS chronological
+workload replay uses 19.9m ICB-assigned MRI/echo procedures over 36 months;
+pressure-ranked MRI coverage gain was 0.38 pp with uncertain equity gains.
 
 United States: RadNet filings disclose 21.9m selected procedures across 11
 quarters. For the six-quarter retrospective workload, finance PPO improves

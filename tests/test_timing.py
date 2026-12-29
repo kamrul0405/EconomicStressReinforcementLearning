@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from src import timing as t,timing_explore as te,timing_shaping as ts,timing_doubleq as dq,timing_belief as tb
+from src import timing as t,timing_explore as te,timing_shaping as ts,timing_doubleq as dq,timing_belief as tb,timing_capital as tc,timing_health as th
 class TimingTests(unittest.TestCase):
     def test_stationary_regimes_and_budget(self):
         for r in t.RHOS:
@@ -49,4 +49,18 @@ class TimingTests(unittest.TestCase):
         np.testing.assert_allclose(ev@tb.PRIOR,v[0,0,t.EMPTY].mean(),atol=1e-12)
         known=np.mean([t.backward(r)[0][0,t.EMPTY].mean() for r in t.RHOS])
         self.assertLessEqual(ev@tb.PRIOR,known+1e-10)
+    def test_fixed_capital_and_service(self):
+        for rho in t.RHOS:
+            _,_,p=tc.mandatory_dp(rho)
+            comps=tc.exact_components(p,rho)
+            self.assertAlmostEqual(comps[3],5)
+            self.assertAlmostEqual(comps[4],0)
+            self.assertAlmostEqual(comps[0],comps[1]-comps[2])
+            served,opp=th.exact(p,rho)
+            self.assertTrue(np.all(served<=opp))
+            self.assertGreaterEqual(served.sum(),0)
+            np.testing.assert_allclose(tc.budget_value(t.B,rho),t.backward(rho)[0][0,t.EMPTY])
+    def test_actual_activity_scope(self):
+        rows,s=th.activity();self.assertEqual(len(rows),7)
+        self.assertTrue(all(-1<=x[3]<=1 for x in s))
 if __name__=="__main__":unittest.main()
