@@ -1,0 +1,54 @@
+[
+  {
+    "file": "quality_2019.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2019-10-31.zip",
+    "bytes": 17056453,
+    "sha256": "9118772dc7e95068cb6508c7a685cc282e15393bcc3e2214d6761828c65b628d"
+  },
+  {
+    "file": "quality_2020.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2020-10-16.zip",
+    "bytes": 14966863,
+    "sha256": "b98a03865d76fbcc50398caabaca355d6aa5a9ee55d48d910dd1567c3acea277"
+  },
+  {
+    "file": "quality_2021.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2021-10-27.zip",
+    "bytes": 14769479,
+    "sha256": "4fcaeea27c81a382b029b4ffb28689590a4192027475dd69112437a01c4bcdae"
+  },
+  {
+    "file": "quality_2022.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2022-10-06.zip",
+    "bytes": 14753205,
+    "sha256": "cd258649ad9b0ae9928321a891a6060c85fe90b87f6e7be5b2ad9d81e0359038"
+  },
+  {
+    "file": "quality_2023.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2023-11-06.zip",
+    "bytes": 16527213,
+    "sha256": "2a39f58397aeed70bb4281e85b57f41aa84322c9c6eb0c760c2d8d5e62e4534f"
+  },
+  {
+    "file": "quality_2024.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2024-10-30.zip",
+    "bytes": 15146617,
+    "sha256": "c0bb9ca111aeec16b9220da52b1aa5b33582284ecfd9cf29f1c3c39f1250ae8b"
+  },
+  {
+    "file": "quality_2025.zip",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2025-11-26.zip",
+    "bytes": 15810924,
+    "sha256": "f3d447ccb50d2ba189c19bbb0d84f72031452bb36ca03b51df9e0d8924b52e72"
+  },
+  {
+    "file": "linkage_2023.csv",
+    "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/chsp/compendium/chsp-hospital-linkage-2023.csv",
+    "error": "unavailable/unexpected payload HTTP 403"
+  },
+  {
+    "file": "linkage_2020.csv",
+    "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/chsp/compendium/chsp-hospital-linkage-2020-rev.csv",
+    "error": "unavailable/unexpected payload HTTP 403"
+  }
+]

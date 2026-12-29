@@ -1,0 +1,12 @@
+# Public source files are fetched locally, not redistributed.
+data/*.csv
+data/*.zip
+data/closures_download
+data/closures_page.html
+results/panel_clean.csv
+results/matched_pairs.csv
+results/forecast_holdout.csv
+results/attrition.csv
+results/quality_pairs.csv
+results/quality_measures.csv
+__pycache__/

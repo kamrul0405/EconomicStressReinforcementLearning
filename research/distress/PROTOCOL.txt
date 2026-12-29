@@ -1,0 +1,19 @@
+# Exploratory protocol -- fixed before viewing matched outcomes
+# The Hidden Economics of Survival
+#
+# Official annual cost reports FY2011-24 (latest revision, not filing vintages),
+# UNC 2026-11-06 closure records, Census 2020 ZCTA approximations.
+# Events 2013-22; full inpatient cessation and conversion both retained with type flagged.
+# Annual reports selected using fiscal end year; 330-400 days and acute hospital STH/CAH.
+# Baseline = event year -1; pretrend = -2 to -1; follow-up = event year +2.
+# Exclude same ZIP for conservative self exclusion; treated 0<dist<=25mi;
+# control 50-100mi and same state, same CAH/STH, no other event within 25mi
+# during event +/-2 years. Exclude treated overlap as well.
+# Match normalized baseline log beds, volume, revenue, occupancy, margin,
+# pretrend in margin and volume, 1:1 without replacement within event.
+# No outcomes are used to rank controls. Complete-case survivor sample;
+# missing follow-up is independently counted. No causal or trading claims.
+# Compare observed volume and operating profit margin, treated-minus-match;
+# use event-level averages and bootstrap events, not repeated hospital rows.
+# 2013-17 development; 2018-22 independent calendar holdout; report both.
+# Descriptive estimates do not identify closure impact because closure is endogenous.

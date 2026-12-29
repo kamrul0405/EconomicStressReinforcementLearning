@@ -1,0 +1,104 @@
+[
+  {
+    "file": "cost_2011.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/b9d68c82-8adb-46f0-9d9a-d49f2b3e9319/CostReport_2011_Final.csv",
+    "bytes": 4151511,
+    "sha256": "cf893221cd007bc488dd7b99061290df7585eaebe92630c8929715f29d779086"
+  },
+  {
+    "file": "cost_2012.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/1ed975f4-abc2-4e71-90c2-0d81cea4c3b8/CostReport_2012_Final.csv",
+    "bytes": 4203668,
+    "sha256": "d15d3af87c702d11c6e627005294f6e517719a4ef38809336873178c9c6da456"
+  },
+  {
+    "file": "cost_2013.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/33bcf4f2-fbaf-4d82-b945-f9ac40896525/CostReport_2013_Final.csv",
+    "bytes": 4241430,
+    "sha256": "33d5a9c50c41e378750066b7b7992fb8f017a525a753921c9b8a03ffc5208685"
+  },
+  {
+    "file": "cost_2014.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/64bbb8b4-55c1-410f-a676-afff804e571c/CostReport_2014_Final.csv",
+    "bytes": 4245527,
+    "sha256": "7ef533424449ea46329b5f4ba18da112254b6fa83ee0d8b60c8563c6ccf078be"
+  },
+  {
+    "file": "cost_2015.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/ccf521c3-429e-4ac5-889d-e2e07d9b0b82/CostReport_2015_Final.csv",
+    "bytes": 4241420,
+    "sha256": "769cbc20bfd7804c8b27918ad7bbeb6e6507b20612a03e437de757c3e8b0e5b9"
+  },
+  {
+    "file": "cost_2016.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/e35f9c2f-8b57-44d6-9b4d-20dc1ea3d89f/CostReport_2016_Final.csv",
+    "bytes": 4207542,
+    "sha256": "525baaaf2d01115bc19fa0971f73110cb70f1d71bce8f32cdb063ab4de14af8a"
+  },
+  {
+    "file": "cost_2017.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/e708feb7-2645-4e94-8e97-7780f93d41a0/CostReport_2017_Final.csv",
+    "bytes": 4175965,
+    "sha256": "405888ab4b9e19c0e2597b59f024f0cbaddaa0d0432682ddafbfb8493760df97"
+  },
+  {
+    "file": "cost_2018.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/e26efb20-0229-4b2a-861f-0552d9260bab/CostReport_2018_Final.csv",
+    "bytes": 4175984,
+    "sha256": "784e2f27f5ff126235c36576d2a838f8752437c5edcff7c90dda62dc59f69195"
+  },
+  {
+    "file": "cost_2019.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/93e2ef4e-7e38-41b8-b858-6434061194fb/CostReport_2019_Final.csv",
+    "bytes": 4159341,
+    "sha256": "26be9187e5acbfbd867ebfd863f842a22bacd6fe423a1088f252dcdbfe797ffb"
+  },
+  {
+    "file": "cost_2020.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-09/3751e76b-c99e-48d0-b1e5-0706d9eeaf4d/CostReport_2020_Final.csv",
+    "bytes": 4127703,
+    "sha256": "1c9eb532587ed02e4703a1bf954900dc2e886132419ec722fb101919a3680883"
+  },
+  {
+    "file": "cost_2021.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-10/8b21076c-309e-4eff-a3fe-bd11dff527ca/CostReport_2021_Final.csv",
+    "bytes": 4133308,
+    "sha256": "9ad1c3655dab084e7c9666c2103aba6422f555b5acb1e860d5c80a572acfb6af"
+  },
+  {
+    "file": "cost_2022.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-10/1be4ec08-6d9d-4e05-b871-c4d74fe81089/CostReport_2022_Final.csv",
+    "bytes": 4132213,
+    "sha256": "4633eaa53eed156bb6480ba76c4fad426236a3b4f7a345a77f12bd511c427a4f"
+  },
+  {
+    "file": "cost_2023.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-10/e48e1326-aeeb-4ad4-acf6-a506871b6d20/CostReport_2023_Final.csv",
+    "bytes": 4155060,
+    "sha256": "0412fb0050b58260b1c94d4d7cbe43e249d30f37deed9e6727df705fd648b878"
+  },
+  {
+    "file": "cost_2024.csv",
+    "url": "https://data.cms.gov/sites/default/files/2026-10/46b1f5a0-a9dd-4431-beee-2ee7194b4135/CostReport_2024_Final.csv",
+    "bytes": 4153389,
+    "sha256": "bde32414133a7b4ae0bb092654f805ad9d20335764cb4f91feeb4ca129c4e782"
+  },
+  {
+    "file": "closures_download",
+    "url": "https://www.shepscenter.unc.edu/download/11619/?tmstv=1798546563",
+    "bytes": 36296,
+    "sha256": "98ace1bdea78fcad03ab832c037957ba6c946f8a33ea9b429f5044445f8c31d4"
+  },
+  {
+    "file": "closures_page.html",
+    "url": "https://www.shepscenter.unc.edu/programs-projects/rural-health/rural-hospital-closures/",
+    "bytes": 131864,
+    "sha256": "b62de92a6e02d90f901ca7cce5213b00d2b7eb81063cb8885158799edad83a19"
+  },
+  {
+    "file": "zcta.zip",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_zcta_national.zip",
+    "bytes": 998037,
+    "sha256": "335402fb16b41303a3760f8956d2af005bbd6919b8dc6f4a96048af0005957a6"
+  }
+]
