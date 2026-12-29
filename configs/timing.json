@@ -1,0 +1,70 @@
+{
+  "horizon": 16,
+  "budget": 5,
+  "equipment_cost": [
+    0,
+    2,
+    1
+  ],
+  "regimes": [
+    "low headroom",
+    "MRI-favourable",
+    "CT-favourable"
+  ],
+  "persistence": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "headroom": [
+    [
+      0.35,
+      0.8
+    ],
+    [
+      2.5,
+      0.65
+    ],
+    [
+      0.55,
+      3.1
+    ]
+  ],
+  "contribution": [
+    [
+      0.24,
+      0.12
+    ],
+    [
+      0.38,
+      0.125
+    ],
+    [
+      0.22,
+      0.23
+    ]
+  ],
+  "discount_annual": 0.08,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "rollout_paths": 2048,
+  "updates": 400,
+  "epochs": 4,
+  "clip": 0.2,
+  "gae_lambda": 0.95,
+  "learning_rate": 0.075,
+  "min_learning_rate": 0.015,
+  "critic_rate": 0.2,
+  "entropy_start": 0.01,
+  "entropy_end": 0.001,
+  "action_margin": 0.01,
+  "evaluation_paths": 4096,
+  "evaluation_seed": 197203,
+  "bootstrap_seed": 197206,
+  "bootstrap_draws": 3000
+}
