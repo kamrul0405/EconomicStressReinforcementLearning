@@ -1,0 +1,45 @@
+{
+  "horizon": 6,
+  "discount": 0.9259259259259258,
+  "occupancy_profiles": [
+    [
+      0.2883561643835616,
+      0.2883561643835616
+    ],
+    [
+      0.2883561643835616,
+      0.5568852380496216
+    ],
+    [
+      0.5568852380496216,
+      0.2883561643835616
+    ],
+    [
+      0.5568852380496216,
+      0.5568852380496216
+    ]
+  ],
+  "shock_magnitudes": [
+    0.0,
+    0.20081207107008014,
+    0.4913682496293676
+  ],
+  "rho": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "seed": [
+    21,
+    42,
+    63,
+    84,
+    105
+  ],
+  "batch": 32768,
+  "updates": 240,
+  "unique_gpu_transitions": 39321600,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_kernel_seconds": 0.028402623999999984,
+  "note": "Derived scenario magnitudes from historical positive matched growth, not actual annual displaced patient flows. Counterfactual financial parameters assumed."
+}
