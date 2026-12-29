@@ -1,0 +1,4 @@
+x,y,n,pearson_r,spearman_r
+selected procedure growth,group revenue growth,7,0.9655561409052548,0.9285714285714288
+selected procedure growth,group adjusted EBITDA growth,7,0.8605916756147075,0.8571428571428573
+MRI+CT selected-volume share change,group adjusted EBITDA margin change,7,0.17996398053566315,-0.1785714285714286
