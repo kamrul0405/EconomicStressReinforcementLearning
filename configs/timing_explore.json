@@ -1,0 +1,16 @@
+{
+  "episodes": 2688,
+  "full_starts": 1344,
+  "active_transitions_per_update": 32768,
+  "updates": 400,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "evaluation_seed": 197203,
+  "bootstrap_seed": 197207,
+  "bootstrap_draws": 3000
+}
