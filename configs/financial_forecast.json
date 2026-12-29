@@ -1,0 +1,20 @@
+{
+  "first_test": "2025Q1",
+  "last_test": "2026Q3",
+  "prospective_target": "2026Q4",
+  "forecast_lock_date": "2026-12-29",
+  "productivity_history_quarters": 3,
+  "center_change_history_quarters": 3,
+  "cash_capex_history_quarters": 4,
+  "cash_acquisition_history_quarters": 4,
+  "illustrative_multiples": [
+    10,
+    12,
+    14
+  ],
+  "margin_delta_pp": [
+    -1,
+    0,
+    1
+  ]
+}
