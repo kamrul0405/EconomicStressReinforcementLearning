@@ -1,0 +1,30 @@
+{
+  "updates": 400,
+  "sweeps": 4,
+  "eps_start": 1,
+  "eps_end": 0.1,
+  "alpha_start": 0.45,
+  "alpha_end": 0.06,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "persistence_grid_points": 101,
+  "evaluation_seed": 197203,
+  "bootstrap_seed": 197211,
+  "bootstrap_draws": 3000,
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}
