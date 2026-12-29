@@ -33,3 +33,5 @@ consolidated GAAP capex. These USD figures contextualise the experiment
 but do not calibrate actual company cash flows or prove causality.
 
 Australian transfer: aihw_imaging_chart.csv contains approximate rounded million-service values digitised from the AIHW published Figure 5; not an exact claims microdataset. See docs/australia-protocol.md. idx_financial_context.csv contains reported commercial-context metrics in AUD millions; blank fields are not inferred.
+
+Point-in-time RadNet data: radnet_vintage_quarterly.csv records first-vintage headline group financials, reported network footprint and YTD GAAP cash outflows with SEC filing/acceptance dates and links. radnet_vintage_guidance.csv records imaging segment annual management guidance at each release. The Q3 2026 center count is sourced from same-day 10-Q.

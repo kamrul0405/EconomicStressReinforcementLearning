@@ -382,3 +382,9 @@ Offline replay: python -m src.australia --verify.
 ![Australian activity and discounted capital returns](figures/commercial/commercial.png)
 
 [Capital scorecard](figures/commercial/capital_scorecard.csv): conditional downside, NPV/discounted capital, and implied residual value required at the mean NPV. The ratio is not annualised or a company return.
+
+## Financial underwriting: point-in-time disclosure backcheck
+
+Seven sequential retrospective quarterly nowcasts use only prior SEC filing-vintage inputs, with simple seasonal and growth-momentum benchmarks. A reported-center-footprint/productivity and capital-cash-flow bridge achieves 3.75% revenue MAPE, 11.14% adjusted EBITDA MAPE and 14.65% cash PPE spend MAPE, versus 3.00%, 14.74% and 19.85% for momentum. Acquisition cash spending remains difficult to forecast. The test does not estimate stock prices or establish that RL forecasts company performance. The Q4 2026 forecast is locked on 29 December 2026 before results publication. [Protocol](docs/financial-forecast-protocol.md) | [Analyst memo](docs/investment-memo.md) | [Locked forecast](results/financial_forecast/locked_2026Q4.csv).
+
+![Financial forecast and capital deployment backcheck](figures/financial_forecast/forecast.png)

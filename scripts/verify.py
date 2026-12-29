@@ -240,6 +240,10 @@ def main():
         subprocess.run([sys.executable, "-m", "src.australia", "--verify"], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/commercial_figure.py", "--verify"], cwd=ROOT, check=True)
 
+    if (ROOT / "configs/financial_forecast.json").is_file():
+        subprocess.run([sys.executable, "-m", "src.financial_forecast", "--verify"], cwd=ROOT, check=True)
+        subprocess.run([sys.executable, "scripts/financial_forecast_figure.py", "--verify"], cwd=ROOT, check=True)
+
 
 if __name__ == "__main__":
     main()
