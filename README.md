@@ -26,3 +26,29 @@ Install the pinned original benchmark environment with the root requirements.txt
 The focused coursework supplementary archive contains the required source-reproduction materials and this branch's research folder, matching the named commit; older unrelated EquityPPO experiments remain in the repository for historical continuity. Full public source datasets are not redistributed. The private manuscript must not be published before marking. Consult the detailed README for accurate AI/tool acknowledgement and inherited-code attribution.
 
 [Earlier EquityPPO research and historical README](docs/prior-equityppo-readme.md)
+
+## Marker quickstart (CPU replay)
+The primary reproduced published result is PPO-Clip on InvertedPendulum from Schulman et al. (2017), implemented by CleanRL at **fe8d8a03c41a7ef5b523e2e354bd01c363e786bb**. The principal comparison in the new categorical healthcare MDP changes only the occupancy observation; exact DP controls, stress tests, transfer and Monte Carlo interrogate the same learned policies. These are not separate claimed algorithmic contributions.
+
+From the repository root, use a Python 3.11 environment and install the appropriate pinned requirements. For the legacy continuous-control benchmark install root requirements.txt; for the healthcare experiment use research/distress/requirements.txt. Then:
+- `python research/distress/verify_baseline.py` replays the saved original benchmark logs and planned source comparison.
+- From research/distress, `python verify_models.py`, `python verify_nhs.py` and `python verify_economic_uncertainty.py` reevaluate saved learned policies; OpenCL imports but no GPU context is needed.
+- `python adaptive_value.py`, `python liquidity_risk.py`, `python monte_carlo_stress.py`, `python lab_style_diagnostics.py` reproduce exact plan/finance and sampled risk/diagnostic outputs. The source snapshots and data-derived tables in the supplementary ZIP allow local replay.
+- `python filing_forecast.py data/sec_facts` reproduces the SEC filing-vintage forecast from the compressed snapshot in the supplementary ZIP. Download sources and verify their hashes following research/distress/README.md if rerunning empirical analyses from raw public data.
+
+Figure regeneration map (vector PDF outputs):
+| Figure | File | Script |
+| --- | --- | --- |
+| Historical evidence/forecast | empirical.pdf | figures.py |
+| Conditional mechanism | network_mechanism.pdf | mechanism_figures.py |
+| Source benchmark | replication.pdf | root scripts/journal.py, verify_baseline.py |
+| Event dynamics | event_dynamics.pdf | mechanism_figures.py |
+| Accounting conversion | investment_conversion.pdf | figure_investment_indicators.py |
+| Paired learning and information | learning_v2.pdf | lab_style_diagnostics.py |
+| Return and service | redistribution.pdf | figures.py |
+| Funding feasibility | liquidity_risk.pdf | figure_liquidity.py |
+| Transfer | transfer.pdf | figure_transfer.py |
+| Service-weight frontier | service_frontier.pdf | mechanism_figures.py |
+| Monte Carlo paths | monte_carlo_paths.pdf | figure_monte_carlo.py |
+| Economic stress transfer | economic_uncertainty.pdf | verify_economic_uncertainty.py |
+Supplementary visualisations include lab_performance_profile.pdf, monte_carlo_risk.pdf, adaptive_value.pdf and routing_surface.pdf, with the corresponding data and scripts documented in research/distress/README.md. All plotted comparisons are generated from saved computational results; the paper is private until marked.

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "nature": "Measured representative reruns in independent extracted archive, not original end-to-end training logs",
+  "python": "3.11.9",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "ppo_seed21_full_elapsed_seconds": 4.507409599958919,
+  "ppo_seed21_full_kernel_seconds": 0.007320800000000001,
+  "ppo_active_transitions": 7854210,
+  "ppo_frozen_policy_identical": true,
+  "double_q_five_seed_elapsed_seconds": 21.382608799962327,
+  "double_q_unique_transitions": 39321600,
+  "double_q_reference_results_match": true,
+  "commands": ["closure_ppo_gpu.Device(); closure_ppo_gpu.train(21, False, device)", "python closure_mdp_gpu.py in a copy of the supplement"]
+}
