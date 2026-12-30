@@ -50,7 +50,11 @@ Figure regeneration map (vector PDF outputs):
 | Transfer | transfer.pdf | figure_transfer.py |
 | Service-weight frontier | service_frontier.pdf | mechanism_figures.py |
 | Monte Carlo paths | monte_carlo_paths.pdf | figure_monte_carlo.py |
-| Economic stress transfer | economic_uncertainty.pdf | verify_economic_uncertainty.py |
+| Routing signal reliability | route_signal_compact.pdf | figure_route_signal.py |
 Supplementary visualisations include lab_performance_profile.pdf, monte_carlo_risk.pdf, adaptive_value.pdf and routing_surface.pdf, with the corresponding data and scripts documented in research/distress/README.md. All plotted comparisons are generated from saved computational results; the paper is private until marked.
 
 Listed-operator underwriting extension: [reported cash conversion, refinancing sensitivity and timestamped cash forecast](research/distress/README.md#listed-healthcare-underwriting-cash-conversion-and-refinancing-sensitivity).
+
+## Referral validation, reliability and transactions (additional marker replay)
+- From research/distress, `python routing_uncertainty.py --verify`, `python route_signal.py --verify`, `python route_noise.py --verify` replay frozen routing/economic uncertainty and noisy-observation experiments without new GPU training. `python figure_route_signal.py` regenerates Figure 12 (route_signal_compact.pdf) and detailed Figure route_signal_full.pdf. Prior economic uncertainty scatter remains in supplement; Table 7 retains those results.
+- `python imed_underwriting.py` replays normalized illustrative I-MED cash sensitivities. `python fetch_hsa.py data` fetches 10 independently checksummed official aggregate HSA inputs; after pinned cost reports and `python pilot.py` (see detailed README), `python empirical_routing.py data` reproduces the catchment analysis. `python figure_routing_imed.py` renders the empirical catchment, routing stress and transaction figures; these supplement the 12-page paper.

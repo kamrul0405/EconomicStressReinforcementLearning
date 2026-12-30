@@ -1,0 +1,71 @@
+{
+  "horizon_months": 120,
+  "ratios": {
+    "PET target": 0.22,
+    "PET historical": 0.29,
+    "Greenfield target": 0.28,
+    "Greenfield historical": 0.34
+  },
+  "unit_capex": 1,
+  "assumptions": {
+    "fixed": 0.2,
+    "maintenance": 0.03,
+    "wc": 0.06,
+    "tax": 0.25,
+    "discount": 0.11,
+    "initial_util": 0.2,
+    "interest": 0.07,
+    "term": 60
+  },
+  "launch_months": {
+    "All now": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Two every six months": [
+      0,
+      0,
+      6,
+      6,
+      12,
+      12,
+      18,
+      18,
+      24,
+      24
+    ],
+    "One every three months": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27
+    ],
+    "Five then five": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      18,
+      18,
+      18,
+      18
+    ]
+  },
+  "interpretation": "Illustrative unit project and 10 identical sites; public group transaction mix and mature EBITDA ratios are disclosure anchors only. No actual marginal unit capital, working capital, financing terms, EBITDA ramp, valuation, or default inference."
+}
