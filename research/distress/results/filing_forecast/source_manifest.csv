@@ -1,0 +1,6 @@
+ticker,cik,sha256,url
+HCA,860730,5895f10c36e6da57e73c5a7354bcb97449c46b6de882a1106b2abd4907e53274,https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json
+UHS,352915,db2fd9343474d4964e34d336884f61f3fc500cafd4b42fd526044cad70cf1dd8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000352915.json
+THC,70318,a2451f067ee5b4e22758c2cbb2b62a7254c6d640ff7da4eba0185510cfe5f711,https://data.sec.gov/api/xbrl/companyfacts/CIK0000070318.json
+CYH,1108109,d0d0c06efcf64eba8314f144c3709191c5b835001a34dbb2ffa2134071900ad2,https://data.sec.gov/api/xbrl/companyfacts/CIK0001108109.json
+ARDT,1756655,9a861826bb81c7f341ef6c5c7ef955658dced919547c17518ea1c588565e2e25,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756655.json
