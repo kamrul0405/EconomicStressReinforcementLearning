@@ -1,0 +1,98 @@
+{
+  "training_signal_accuracy": 0.5,
+  "prior": "equal true routing bins and 27 economic models",
+  "confusion": [
+    [
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.5,
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.5,
+      0.25,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25,
+      0.5,
+      0.25
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ]
+  ],
+  "conditional_true_given_reported": [
+    [
+      0.6666666666666666,
+      0.4,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.4,
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.2,
+      0.5,
+      0.2,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25,
+      0.4,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.6666666666666666
+    ]
+  ],
+  "seeds": [
+    21,
+    42,
+    63,
+    84,
+    105
+  ],
+  "route_anchors": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "same_active_per_fit_as_boosted_clean": 39271050,
+  "total_active": 196355250,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_kernel_seconds": 0.04852870399999997,
+  "elapsed_seconds": 59.56207275390625,
+  "assumption": "Signal fixed for episode; training posterior uses known hypothetical confusion; held-out routes and economics disjoint. No accuracy inferred from observed Medicare pilot."
+}
