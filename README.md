@@ -52,3 +52,5 @@ Figure regeneration map (vector PDF outputs):
 | Monte Carlo paths | monte_carlo_paths.pdf | figure_monte_carlo.py |
 | Economic stress transfer | economic_uncertainty.pdf | verify_economic_uncertainty.py |
 Supplementary visualisations include lab_performance_profile.pdf, monte_carlo_risk.pdf, adaptive_value.pdf and routing_surface.pdf, with the corresponding data and scripts documented in research/distress/README.md. All plotted comparisons are generated from saved computational results; the paper is private until marked.
+
+Listed-operator underwriting extension: [reported cash conversion, refinancing sensitivity and timestamped cash forecast](research/distress/README.md#listed-healthcare-underwriting-cash-conversion-and-refinancing-sensitivity).
