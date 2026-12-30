@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2015,
+    "url": "https://data.cms.gov/sites/default/files/2021-11/d91e8043-d137-4b3e-bac7-c13387cab29b/HSAF_2015_SUPPRESS.csv",
+    "bytes": 15661866,
+    "sha256": "2ec8b245aa067db0c96a71b06d545446c2d4e276fa1280c836e8e4b215a8c945"
+  },
+  {
+    "year": 2016,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/7e1f952c-70bc-43e1-8c3b-e312f796c131/Hospital_Service_Area_2016.csv",
+    "bytes": 41002391,
+    "sha256": "ffa9f47eec17927f6e3692b2d16f54e18b90f949f4c8adf021134f8159a6749b"
+  },
+  {
+    "year": 2017,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/401038c4-07da-42f4-b98b-a25ddab4ab5a/Hospital_Service_Area_2017.csv",
+    "bytes": 41844333,
+    "sha256": "40257125b58fc07d1bc43fab7a4110dadb5aa7c29238bdb0d68425ceeb7d8fa5"
+  },
+  {
+    "year": 2018,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/fe062fa5-76e6-4cff-aa6e-e97a9eefe191/Hospital_Service_Area_2018.csv",
+    "bytes": 41931337,
+    "sha256": "4f4ec6b2dbac94cbb0ec5e1b8cbefc8a7a5e742ef0a7911892fba0bd0da28dac"
+  },
+  {
+    "year": 2019,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/90262ee6-b957-4c3e-b2f0-a960b0ae0ed5/Hospital_Service_Area_2019.csv",
+    "bytes": 41708873,
+    "sha256": "c3da9c6a29f31b28bd7a39581d117a45fa03bf2bc5f7188a34979261b6c544ae"
+  },
+  {
+    "year": 2020,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/000bef33-e8b9-43bd-be62-4e029110aa8b/Hospital_Service_Area_2020.csv",
+    "bytes": 38024051,
+    "sha256": "b9e3c6b0ea9e9f6729fd39e8925cbba6dd18909f6fa7cdeb3c9dc1d6b7c0c07f"
+  },
+  {
+    "year": 2021,
+    "url": "https://data.cms.gov/sites/default/files/2022-10/8c7636db-1339-4299-80e9-4c1efa80b614/Hospital_Service_Area_2021.csv",
+    "bytes": 39853261,
+    "sha256": "832876ca6111ee67243e371bcebc66fa96e5e65fb2f456c830df038760414fc3"
+  },
+  {
+    "year": 2022,
+    "url": "https://data.cms.gov/sites/default/files/2023-06/efbdf792-a370-4963-8bb6-0629214089f8/Hospital_Service_Area_2022.csv",
+    "bytes": 44055925,
+    "sha256": "dc83c6a5bbcb892be0668d87afa95b296dc816a58d98397beb8924bdc9754d9e"
+  },
+  {
+    "year": 2023,
+    "url": "https://data.cms.gov/sites/default/files/2024-07/88791b91-c9e4-448f-b961-60313b43bc40/Hospital_Service_Area_2023.csv",
+    "bytes": 44451075,
+    "sha256": "0482a469051a78bc52d16028c25de530ef85fefa7c4166d2dd483f85580d8291"
+  },
+  {
+    "year": 2024,
+    "url": "https://data.cms.gov/sites/default/files/2025-07/8fca1932-adaa-411d-a912-78fb0854a286/Hospital_Service_Area_2024.csv",
+    "bytes": 26951355,
+    "sha256": "1698b7fb8372ebafe126099e2b2406a841411f6eb2d22f50ca9add545bff5aa8"
+  }
+]

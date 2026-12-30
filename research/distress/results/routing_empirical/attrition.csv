@@ -1,0 +1,19 @@
+event_id,event,year,ccn,pre_published_cases,post_published_cases,origin_zips,retained_origin_cases,status,recipients
+32,Shands Lake Shore Regional Medical Center,2020,100156,4232.0,4431.0,16,4078.0,post closure provider still reporting >10% pre volume,
+33,Cumberland River Hospital,2020,441319,122.5,0.0,2,99.5,eligible,62.0
+38,Decatur County General Hospital,2020,440070,128.5,0.0,2,114.0,eligible,55.0
+44,Pinnacle Regional Hospital,2020,260004,70.0,0.0,1,70.0,eligible,37.0
+46,Ellwood City Medical Center ,2019,390008,312.0,0.0,3,288.5,eligible,103.0
+54,Regional General Hospital,2019,100322,17.5,0.0,0,0.0,no stable published catchment,
+55,Jamestown Regional Medical Center,2019,440083,718.0,0.0,8,703.0,eligible,62.0
+56,Mercy Hospital El Reno,2019,370011,106.5,0.0,1,101.0,eligible,48.0
+59,Georgiana Medical Center,2019,010047,301.0,0.0,4,295.5,eligible,39.0
+62,Doctors Hospital at Deer Creek,2019,190297,294.0,0.0,6,288.0,eligible,43.0
+63,Fairfield Memorial Hospital,2018,421302,6.5,0.0,0,0.0,no stable published catchment,
+64,Little River Healthcare Cameron Hospital,2018,670094,19.5,0.0,1,19.5,eligible,54.0
+66,Adventist Health Feather River,2018,050225,2455.5,0.0,8,2318.0,eligible,33.0
+68,Latimer County General Hospital,2018,370072,26.0,0.0,1,26.0,eligible,43.0
+69,McKenzie Regional Hospital,2018,440182,245.0,0.0,5,228.5,eligible,53.0
+70,Sayre Community Hospital,2018,370103,6.0,0.0,0,0.0,no stable published catchment,
+72,Twin Rivers Regional Medical Center,2018,260015,659.5,0.0,9,627.5,eligible,45.0
+73,Coalinga Regional Medical Center,2018,050397,34.0,0.0,1,34.0,eligible,24.0
