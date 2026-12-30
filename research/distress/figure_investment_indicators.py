@@ -10,10 +10,11 @@ q=pd.read_csv(R/'pretrend_sensitivity.csv');q=q[q.cohort=='all'].set_index('metr
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':8,'pdf.fonttype':42,'axes.spines.top':False,'axes.spines.right':False})
 navy='#15334C';teal='#087C78';rust='#B34F35';grey='#798B9B'
 fig,ax=plt.subplots(figsize=(3.42,2.05),layout='constrained')
-rows=[('Discharge growth',s.loc['volume'],teal),('Revenue growth',s.loc['revenue'],navy),('Revenue per discharge',s.loc['revenue_intensity'],rust),('Expense per discharge',s.loc['expense_intensity'],grey),('Pre-trend adj. revenue / discharge',q.loc['adjusted_intensity'],navy)]
+rows=[('Discharges',s.loc['volume'],teal),('Revenue',s.loc['revenue'],navy),('Revenue/discharge',s.loc['revenue_intensity'],rust),('Expense/discharge',s.loc['expense_intensity'],grey),('Trend-adjusted R/D',q.loc['adjusted_intensity'],navy)]
 for i,(name,r,c) in enumerate(rows):
     ax.errorbar(r['mean'],i,xerr=[[r['mean']-r.lo],[r.hi-r['mean']]],fmt='o' if i<4 else 's',mfc=c if i<4 else 'white',color=c,ms=5,capsize=3,lw=1.4)
 ax.set_yticks(range(5),[x[0] for x in rows]);ax.invert_yaxis();ax.axvline(0,color=grey,ls='--',lw=.8)
-ax.set_xlabel('Relative change (log-pp; event bootstrap 95% intervals)');ax.set_title('Volume does not translate proportionally into revenue',loc='left',fontsize=8,weight='bold')
+ax.set_xlabel('Relative log-pp (95% intervals)');ax.set_title('Volume-to-revenue conversion',loc='left',fontsize=8,weight='bold')
 for ext in ['pdf','png']:fig.savefig(F/f'investment_conversion.{ext}',bbox_inches='tight',dpi=280,pad_inches=.05)
 plt.close(fig)
+
