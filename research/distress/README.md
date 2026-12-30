@@ -1,7 +1,7 @@
 # The Hidden Economics of Survival
 **Reinforcement learning and the redistribution of value in healthcare markets**
 
-This is a separate research extension of the verified EquityPPO coursework candidate (97fc6d7). The original submission remains unchanged. A financial forecasting claim is *not* established.
+This research branch extends the earlier preserved EquityPPO candidate (97fc6d7). The current private coursework candidate is tied to the exact revision in its code-availability section and supplementary scope file; see the root marker quickstart. No submission or financial forecasting claim is established.
 
 ## Research question
 With an identical displaced-demand process and investment budget, does revealing deployable capacity improve clipped PPO's discounted financial return relative to a policy that observes the same state except capacity? A second, model-aware analysis asks whether the larger initial receiver is necessarily the economically preferred investment. The historical closure comparison and margin-forecast backcheck are exploratory external evidence; they do not identify the effects of managerial action.
