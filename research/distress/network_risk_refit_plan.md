@@ -1,0 +1,3 @@
+# Adaptation after the residual-credit stress
+
+The frozen comparisons are known. To check whether changing behaviour rather than simply repricing orders would help, refit the quadratic fitted-Q control with and without the terminal credit, using identical training histories and fold boundaries. Use only July 2023 to March 2024 starts, because the final start and all of its follow-up must end by February 2025. Compare the two policies under identical continuation rights for three and six additional months, for both schedules and both services. The main measure is the difference between the two policies' bills after credit, divided by the original six-month bill of the policy trained without credit. This is an exploratory extension to a known dataset.

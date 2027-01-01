@@ -1,0 +1,10 @@
+# Early hospital disclosures: analysis plan
+
+Frozen locally before estimating the new peer test. This is an exploratory follow-up on a panel previously used to forecast pretax margins, not a preregistration or untouched holdout.
+
+Hypothesis: if hospital staffing pressures are common, an early operator's labour cost share surprise will predict the sign and size of a later operator's labour cost share surprise in the same calendar quarter. Lower absolute error on that operating line is useful only if it also informs the financial endpoint. Use the original filing panel (HCA, UHS, THC, CYH, ARDT), 2023 Q1 to 2026 Q3 targets, no backfilling gaps or new names. Report matched coverage, not just wins.
+
+1. Baseline for labour expense as a percentage of sales: arithmetic average of that company's previous quarter and same quarter a year earlier. Signal: median of earlier peers' actual minus baseline in percentage points. Add half that surprise to the target baseline; no fitting or weight search.
+2. Only count peer numbers already available from 10-Q or 10-K before the target's first post-period Item 2.02 event date or periodic filing, whichever is earlier. Exclude same-day peers. Require a matching target 8-K results event, and respect the common coverage dates of the submission snapshots. These are public periodic report dates, not necessarily the first moment a market participant could learn a fact. Show diagnostic with no publication lag (all other issuers) on identical targets, never as a feasible signal.
+3. Secondary endpoint: subtract the same half surprise from an analogous own-history pretax margin forecast, holding other income and costs fixed. No equity-return or consensus claim. Compare matched absolute errors, equal weight per issuer-quarter, percentile ranges from resampling whole calendar quarters (10,000 draws; fixed seed 2601); show issuer drops and retention of only signals at least two business days ahead. Count improvements, coverage and fallback (own history whenever no peer). No inference across all healthcare markets, or stock recommendations.
+
