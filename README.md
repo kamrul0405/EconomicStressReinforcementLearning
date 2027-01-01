@@ -6,6 +6,14 @@ Where should a hospital network check spare capacity first? A hospital expecting
 
 [Decision note for investors and operators](research/distress/DECISIONS.md) · [Service constraints](research/distress/access_floor.md) · [Imaging contracts](research/distress/network_risk.md) · [Filing dates](research/distress/analyst_test.md)
 
+## A report or a more flexible buyer?
+
+The first comparison gave one manager an early report and left the other following an old purchasing plan. A tougher test lets both managers see the latest construction price and choose among the same three plans. Only one sees the occupancy report. Both must preserve expected service relative to the delayed policy.
+
+**With five new pairs of trained policies, the report helped in the base case but added almost nothing on average across 64 stress settings.** What mattered was how many spare beds could actually be staffed. With only 4% of spare capacity usable, the report helped in 2 of 16 settings; with 15% usable it helped in 14 of 16. Both buyers assumed 10% was usable. A correct report can still lead to a bad order if a manager overestimates the capacity available.
+
+The fractions are model inputs, not thresholds estimated from hospital outcomes. The new training seeds test repeatability, not external validity. [Ten additional GPU fits, full controls and exceptions](research/distress/robustness25.md)
+
 ## Protecting access changes the purchase
 
 | Test | What changed | What the result means |
@@ -32,6 +40,7 @@ cd research/distress
 python advance_report.py --verify
 python price_reports.py --verify
 python access_floor.py --verify
+python robustness25.py --verify
 python network_risk.py --verify
 python network_risk_train.py --verify
 python analyst_test.py --verify
