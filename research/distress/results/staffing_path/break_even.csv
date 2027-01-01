@@ -1,0 +1,13 @@
+algorithm,floor,fee,crossings,roots
+DP,blind,0,1,0.8098978038
+DP,blind,0.0005,1,0.9828532030
+DP,delayed,0,1,0.8098978038
+DP,delayed,0.0005,1,0.9828532030
+DP,none,0,1,0.3349964365
+DP,none,0.0005,1,0.6832394428
+PPO,blind,0,1,0.5045601081
+PPO,blind,0.0005,1,0.9572129122
+PPO,delayed,0,1,0.1357390240
+PPO,delayed,0.0005,1,0.8538476401
+PPO,none,0,0,
+PPO,none,0.0005,0,

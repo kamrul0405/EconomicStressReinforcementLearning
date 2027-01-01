@@ -142,15 +142,20 @@ zero(ax);grid(ax);ax.legend(ncol=2,loc='upper left',fontsize=9,handlelength=.9,c
 finish(f,'residual')
 
 S=D/'scarcity/feed'
-f,axs=plt.subplots(1,3,figsize=(6.8,2.52),gridspec_kw={'width_ratios':[.86,1.15,1.]})
-f.subplots_adjust(left=.105,right=.981,bottom=.24,top=.88,wspace=.57)
+# Fixed point geometry gives separate gutters to the left of panels b and c.
+# The long MRI/CT method labels and the vertical saving-axis label cannot
+# intrude into the adjoining plot. Preserve the original total print height.
+f=plt.figure(figsize=(6.8,2.51))
+W,H=6.8*72,2.51*72
+axs=[f.add_axes([left/W,43.5/H,width/W,115.0/H])
+     for left,width in [(40,90),(213,106),(383,96)]]
 panels(axs);a,b,c=axs
 v=pd.read_csv(S/'cross_attribution.csv').groupby('persistence')[['information','algorithm']].mean().loc[['0.0','0.5','0.9','all']]
 p=v.information/v.sum(axis=1)*100
 a.barh(range(4),p,color=navy,height=.59)
 a.barh(range(4),100-p,left=p,color='#D7E1E7',height=.59)
 for j,u in enumerate(p):a.text(4,j,f'{u:.1f}',va='center',color='white',fontsize=10)
-a.set(yticks=range(4),yticklabels=['0','0.5','0.9','All'],ylim=(3.55,-.54),xlim=(0,100),xticks=[0,50,100],xlabel='NPV gain from\ninformation (%)',ylabel='Persistence')
+a.set(yticks=range(4),yticklabels=['0','0.5','0.9','All'],ylim=(3.55,-.54),xlim=(0,100),xticks=[0,50,100],xlabel='Share attributable\nto information (%)',ylabel='Persistence')
 zero(b,'x')
 z=pd.read_csv(S/'cross_control.csv')
 for j,(s,k) in enumerate([(s,k) for s in ['MRI','CT'] for k in ['ppo','fitted','rule']]):

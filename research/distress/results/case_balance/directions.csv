@@ -1,0 +1,5 @@
+from_sign,to_sign,settings
+negative,negative,8
+negative,positive,8
+positive,negative,4
+positive,positive,16

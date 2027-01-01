@@ -2,7 +2,39 @@
 
 **Hospital investment with proximal policy optimisation and Double Q-learning**
 
-A hospital can have empty beds and still lack the capacity to accept another referral. This study asks when a network should pay for information about those beds before it buys equipment or hires staff.
+A hospital network is about to commit to an expansion. It can buy two reports now, see the first result before paying for the second, or buy neither. The most interesting comparison is the last one.
+
+[Decision note: the price of waiting](research/distress/ORDER_TIMING.md) · [Report ordering](research/distress/sequential_reports.md) · [Changing staffing](research/distress/staffing_path.md) · [PPO retraining](research/distress/continuation_shift.md)
+
+## A lower research bill is not necessarily a better investment
+
+In one modelled decision, the buyer needs to know whether B has room. If B is already busy, it expands B. If B has space, the next issue is whether that space can take the additional referrals. A favourable staffing assessment then redirects the investment to A.
+
+With stable staffing and two equally priced reports, this rule used 1.20 reports per decision on average. It matched the gross return and service of ordering both while paying **40% less for information**. Against a buyer who chooses the best package in advance using the same assumptions, the fee saving was 19.4%. The result depends on delivery before the order deadline.
+
+![Gains of fixed and sequential report purchases compared with no early reports](research/distress/results/case_balance/order.png)
+
+Values are net of assumed fees, relative to a flexible buyer who orders neither. Staffing in the annual reset case has the same distribution as in the stable case; only the persistence of the first reading changes. The sequential buyer still beats the fixed package but loses to buying neither. This is a controlled simulation, not an estimate of investment returns or clinical outcomes.
+
+### Reliability checks
+
+- With timely delivery, the sequential rule beat the fixed package in 33 of 36 stable settings. It beat buying neither in 22. [Full comparisons](research/distress/results/case_balance/order.csv)
+- Ten additional GPU-assisted fits tested training on uncertain costs. The larger gain breached the original service target in at least one case in 45 of 180 seed–setting pairs. A wider check removed those breaches on the same tests but cut the incremental financial benefit by 85.3%. This was an exploratory fix, not a prospective validation.
+- The effect of combining two reports depends on the mix of hospitals modelled. Dropping the most flexible staffing level reversed the direction of the average interaction under both objectives. [Sensitivity audit](research/distress/results/case_balance/deletions.csv)
+
+Run from the repository root with the [research dependencies](research/distress/requirements.txt) installed. No new GPU training is needed to check the archived work.
+
+~~~bash
+cd research/distress
+python continuation_shift.py --verify
+python continuation_shift_guard.py --verify
+python staffing_path.py --verify
+python staffing_path_curve.py --verify
+python sequential_reports.py --verify
+python cutoff_risk.py --verify
+python case_balance.py --verify
+python report_order_plot.py --verify
+~~~
 
 [The price of a second report](research/distress/INFORMATION_PRICES.md) · [Investment note](research/distress/DECISIONS.md) · [Model design](research/distress/staff_value.md) · [Real hospital records](research/distress/operational_check.md)
 
