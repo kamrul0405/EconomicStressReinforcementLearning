@@ -1,0 +1,25 @@
+ticker,sector,cik,entity,sha256,source_url
+DVA,provider_services_diagnostics,927066,DAVITA INC.,d5869356de208fcbbbdedb3bd0fbdf7d1c6127ab62db147e33072ed1842182a2,https://data.sec.gov/api/xbrl/companyfacts/CIK0000927066.json
+RDNT,provider_services_diagnostics,790526,"RADNET, INC.",36879f6c5f22a5e7302b5e0fcb1b1f839b1fb3f4fc6a95df644d5c63ee41d9b8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000790526.json
+DGX,provider_services_diagnostics,1022079,Quest Diagnostics Inc,09c4c56d1f8e8f97aee78bbd00f9c541df50228d673371597e4b01925dde28b9,https://data.sec.gov/api/xbrl/companyfacts/CIK0001022079.json
+LH,provider_services_diagnostics,920148,LABCORP HOLDINGS INC.,024c2cf75688e055ad5622fdc92a79e3bcd20a8dab40b5cfe8ede52c0e1cd73f,https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json
+EHC,provider_services_diagnostics,785161,Encompass Health Corporation,b81825ec1a34650f39694eb55ba426641c75c1ee71115ce9ccfd95d3be46604b,https://data.sec.gov/api/xbrl/companyfacts/CIK0000785161.json
+ADUS,provider_services_diagnostics,1468328,Addus HomeCare Corp,3725450368d8a90b7677e30e9c8bc9a7c64852aa9e147a233e774cd025fa347d,https://data.sec.gov/api/xbrl/companyfacts/CIK0001468328.json
+UNH,managed_care,731766,UnitedHealth Group Incorporated,d75b31039d2282ac4c9725f96571a0acab3742ca8a34c034f625adaabdebe63b,https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json
+HUM,managed_care,49071,HUMANA INC,dbcb26838f1989b01eb88689b3a05b886d700bb8cf8ab0c70cd060228699b0e9,https://data.sec.gov/api/xbrl/companyfacts/CIK0000049071.json
+ELV,managed_care,1156039,"Elevance Health, Inc.",92363eeffac02977276492b72bbc9bf1a53fdaaca4dcb0d53588eb613be92f8f,https://data.sec.gov/api/xbrl/companyfacts/CIK0001156039.json
+CVS,managed_care,64803,CVS HEALTH Corp,e2151290dfbb08cd7846cdaae3910d145e6181d2dba3320e0fa67461ae013589,https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json
+CNC,managed_care,1071739,CENTENE CORPORATION,4f2b4099952ac1e179fa542f6b7e740ac8beabab1993f499d158ce0f90412d58,https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json
+MOH,managed_care,1179929,"MOLINA HEALTHCARE, INC.",a367085980c03e5c22eb2f14386673fd90a3059ae2e0bef79bea5a78ddd3aeda,https://data.sec.gov/api/xbrl/companyfacts/CIK0001179929.json
+BSX,devices,885725,BOSTON SCIENTIFIC CORP,db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json
+ABT,devices,1800,ABBOTT LABORATORIES,07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json
+SYK,devices,310764,STRYKER CORP,2ff28133788bce8e3978865aae39c56b504011bb3b9cff99bd1fa98d9330f34e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json
+ISRG,devices,1035267,"Intuitive Surgical, Inc.",d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d,https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json
+ZBH,devices,1136869,"ZIMMER BIOMET HOLDINGS, INC.",afc2bc659aa29977778f1737ada88edf80bced7ea5faeada9c9891278e36e533,https://data.sec.gov/api/xbrl/companyfacts/CIK0001136869.json
+BDX,devices,10795,"Becton, Dickinson and Company",2c762992e4de34f331b0074093d89060d19594fea73d75af1e7f39bd7060fb28,https://data.sec.gov/api/xbrl/companyfacts/CIK0000010795.json
+PFE,pharma,78003,PFIZER INC,8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce,https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json
+MRK,pharma,310158,"Merck & Co., Inc.",b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358,https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json
+BMY,pharma,14272,BRISTOL-MYERS SQUIBB COMPANY,6f5d8ef98f7142e3ee53f4559aa773a4265f795075575fb6fddc8bfb02168b90,https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json
+GILD,pharma,882095,"GILEAD SCIENCES, INC.",1c6c241ddb137215b2d1c2496e64895b3287ae59ae2fe963cf4fa725d0856e3d,https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json
+ABBV,pharma,1551152,AbbVie Inc.,6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6,https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json
+JNJ,pharma,200406,Johnson & Johnson,9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7,https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json

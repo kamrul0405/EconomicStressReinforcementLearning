@@ -1,0 +1,7 @@
+sample,model,rate_slope,time_slope
+original,rate,0.697054022004,0
+original,rate_time,-1.75658157229,1.72940291277
+replication,rate,2.10989809402,0
+replication,rate_time,1.35940201952,0.52897426997
+challenge,rate,2.90544731636,0
+challenge,rate_time,4.01458204733,-0.781754568141

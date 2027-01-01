@@ -1,0 +1,83 @@
+ticker,source,name,sha256,url
+DVA,SEC,DAVITA INC.,d5869356de208fcbbbdedb3bd0fbdf7d1c6127ab62db147e33072ed1842182a2,https://data.sec.gov/api/xbrl/companyfacts/CIK0000927066.json
+DVA,Yahoo,DaVita Inc.,93440f491c0b493ff8cf3b1f9a33524352f4425ced8d7e85392e538fe1c6ccea,https://query1.finance.yahoo.com/v8/finance/chart/DVA?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+RDNT,SEC,"RADNET, INC.",36879f6c5f22a5e7302b5e0fcb1b1f839b1fb3f4fc6a95df644d5c63ee41d9b8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000790526.json
+RDNT,Yahoo,"RadNet, Inc.",89ab944ee18bc5e145910340893f5a223c1dc392a5972ca14a1a22c78cd57aea,https://query1.finance.yahoo.com/v8/finance/chart/RDNT?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+DGX,SEC,Quest Diagnostics Inc,09c4c56d1f8e8f97aee78bbd00f9c541df50228d673371597e4b01925dde28b9,https://data.sec.gov/api/xbrl/companyfacts/CIK0001022079.json
+DGX,Yahoo,Quest Diagnostics Incorporated,d8cdd5818ae7f6b98828dffa6edf0ebd6dc2116c2eaaba414ce95614bc0db4a1,https://query1.finance.yahoo.com/v8/finance/chart/DGX?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+LH,SEC,LABCORP HOLDINGS INC.,024c2cf75688e055ad5622fdc92a79e3bcd20a8dab40b5cfe8ede52c0e1cd73f,https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json
+LH,Yahoo,Labcorp Holdings Inc.,50e247819e9963ec8ee3cd2bdb199a734cb8825fd078be93959444836c7acef0,https://query1.finance.yahoo.com/v8/finance/chart/LH?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+EHC,SEC,Encompass Health Corporation,b81825ec1a34650f39694eb55ba426641c75c1ee71115ce9ccfd95d3be46604b,https://data.sec.gov/api/xbrl/companyfacts/CIK0000785161.json
+EHC,Yahoo,Encompass Health Corporation,f158f0bfe8b7b3e987430b43d6ab3e2b24c8d201b9d30cc34cda12bc599e913a,https://query1.finance.yahoo.com/v8/finance/chart/EHC?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ADUS,SEC,Addus HomeCare Corp,3725450368d8a90b7677e30e9c8bc9a7c64852aa9e147a233e774cd025fa347d,https://data.sec.gov/api/xbrl/companyfacts/CIK0001468328.json
+ADUS,Yahoo,Addus HomeCare Corporation,d42aa048ae797a5be318789bc3aa4d342a744cb8021a2451cacb73091c35a25f,https://query1.finance.yahoo.com/v8/finance/chart/ADUS?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+UNH,SEC,UnitedHealth Group Incorporated,d75b31039d2282ac4c9725f96571a0acab3742ca8a34c034f625adaabdebe63b,https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json
+UNH,Yahoo,UnitedHealth Group Incorporated,40098e6789a34829f6d1d3783075c13a044f3d5dbb1708f06e30e1a837fcd14e,https://query1.finance.yahoo.com/v8/finance/chart/UNH?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+HUM,SEC,HUMANA INC,dbcb26838f1989b01eb88689b3a05b886d700bb8cf8ab0c70cd060228699b0e9,https://data.sec.gov/api/xbrl/companyfacts/CIK0000049071.json
+HUM,Yahoo,Humana Inc.,cd13144286db789eee5b5151a60e45d586debda7abd50262ce94cfc41f2fd1cd,https://query1.finance.yahoo.com/v8/finance/chart/HUM?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ELV,SEC,"Elevance Health, Inc.",92363eeffac02977276492b72bbc9bf1a53fdaaca4dcb0d53588eb613be92f8f,https://data.sec.gov/api/xbrl/companyfacts/CIK0001156039.json
+ELV,Yahoo,"Elevance Health, Inc.",3706889f12aad4c7f2c360cfa2cb8f2bf34557b29017b52c07dd05263dd48286,https://query1.finance.yahoo.com/v8/finance/chart/ELV?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+CVS,SEC,CVS HEALTH Corp,e2151290dfbb08cd7846cdaae3910d145e6181d2dba3320e0fa67461ae013589,https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json
+CVS,Yahoo,CVS Health Corporation,ae67f6b9d78d3abbdab1f412a14ca9f1b5b4c3bda42cfbf306473dbadd5a1526,https://query1.finance.yahoo.com/v8/finance/chart/CVS?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+CNC,SEC,CENTENE CORPORATION,4f2b4099952ac1e179fa542f6b7e740ac8beabab1993f499d158ce0f90412d58,https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json
+CNC,Yahoo,Centene Corporation,91316bbc7df6c0bfeaf6ea8508b819dbb8a86024e5348930eb7124fc7dd98840,https://query1.finance.yahoo.com/v8/finance/chart/CNC?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+MOH,SEC,"MOLINA HEALTHCARE, INC.",a367085980c03e5c22eb2f14386673fd90a3059ae2e0bef79bea5a78ddd3aeda,https://data.sec.gov/api/xbrl/companyfacts/CIK0001179929.json
+MOH,Yahoo,"Molina Healthcare, Inc.",52edeb22d7acb0e11e65cab7af6a59652d167737dcf5fb403a79e7a4c0b4bfd9,https://query1.finance.yahoo.com/v8/finance/chart/MOH?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+BSX,SEC,BOSTON SCIENTIFIC CORP,db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json
+BSX,Yahoo,Boston Scientific Corporation,5a259a9adca0226dcb92915f87a7bda60ac8b4fc3b0087aa4a3c0e0ecbad0018,https://query1.finance.yahoo.com/v8/finance/chart/BSX?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ABT,SEC,ABBOTT LABORATORIES,07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json
+ABT,Yahoo,Abbott Laboratories,3c27da5134f75f211303cefee4ce6e0c4e7500d97bacc2169f87f977258e912b,https://query1.finance.yahoo.com/v8/finance/chart/ABT?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+SYK,SEC,STRYKER CORP,2ff28133788bce8e3978865aae39c56b504011bb3b9cff99bd1fa98d9330f34e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json
+SYK,Yahoo,Stryker Corporation,3809e5b18dddb52e533f5111d9f39c9819e1dc837cf88e9b4286f251f9a2d974,https://query1.finance.yahoo.com/v8/finance/chart/SYK?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ISRG,SEC,"Intuitive Surgical, Inc.",d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d,https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json
+ISRG,Yahoo,"Intuitive Surgical, Inc.",845cc7744afa6ca52900d4e0136a891add73673879b4ce25ce6bad499c395cdc,https://query1.finance.yahoo.com/v8/finance/chart/ISRG?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ZBH,SEC,"ZIMMER BIOMET HOLDINGS, INC.",afc2bc659aa29977778f1737ada88edf80bced7ea5faeada9c9891278e36e533,https://data.sec.gov/api/xbrl/companyfacts/CIK0001136869.json
+ZBH,Yahoo,"Zimmer Biomet Holdings, Inc.",dd8c3317c9e61a6c15a624d1535aca79e043cc2a60813cad33085f455aa9c56f,https://query1.finance.yahoo.com/v8/finance/chart/ZBH?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+BDX,SEC,"Becton, Dickinson and Company",2c762992e4de34f331b0074093d89060d19594fea73d75af1e7f39bd7060fb28,https://data.sec.gov/api/xbrl/companyfacts/CIK0000010795.json
+BDX,Yahoo,"Becton, Dickinson and Company",c5b03b968096e0d7e7fdd01319e2cfeeb25de9c483c372c7fccc022a36b6c0bf,https://query1.finance.yahoo.com/v8/finance/chart/BDX?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+PFE,SEC,PFIZER INC,8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce,https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json
+PFE,Yahoo,Pfizer Inc.,475b8319ef13ec581a89f0ec9cc05076a72ad75434bf64e896d7d6f76e62ca4c,https://query1.finance.yahoo.com/v8/finance/chart/PFE?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+MRK,SEC,"Merck & Co., Inc.",b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358,https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json
+MRK,Yahoo,"Merck & Co., Inc.",b4f6a8984a188ea9811eb3d703f9b8202e3c5e36c57b51f0016038388942d790,https://query1.finance.yahoo.com/v8/finance/chart/MRK?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+BMY,SEC,BRISTOL-MYERS SQUIBB COMPANY,6f5d8ef98f7142e3ee53f4559aa773a4265f795075575fb6fddc8bfb02168b90,https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json
+BMY,Yahoo,Bristol-Myers Squibb Company,28266898a8dfbc7da5b26bb07efd989c4fba6b58aa80149e045a3cf2b410aa7d,https://query1.finance.yahoo.com/v8/finance/chart/BMY?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+GILD,SEC,"GILEAD SCIENCES, INC.",1c6c241ddb137215b2d1c2496e64895b3287ae59ae2fe963cf4fa725d0856e3d,https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json
+GILD,Yahoo,"Gilead Sciences, Inc.",0235206ffd41d9f3e3173e297a00f81d8e714b07f46fcfab0abc63490acfd545,https://query1.finance.yahoo.com/v8/finance/chart/GILD?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ABBV,SEC,AbbVie Inc.,6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6,https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json
+ABBV,Yahoo,AbbVie Inc.,a553a9ffe78b7941ac9aa3ac056841db2394108b493621a56ce269e2d036ca89,https://query1.finance.yahoo.com/v8/finance/chart/ABBV?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+JNJ,SEC,Johnson & Johnson,9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7,https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json
+JNJ,Yahoo,Johnson & Johnson,8082e58723cda4b4a976bf786e1215be14cd04a9009d734250652bc1546ed043,https://query1.finance.yahoo.com/v8/finance/chart/JNJ?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+HCA,SEC,"HCA Healthcare, Inc.",5895f10c36e6da57e73c5a7354bcb97449c46b6de882a1106b2abd4907e53274,https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json
+HCA,Yahoo,"HCA Healthcare, Inc.",859a1dc82858e69aaa2d6ffaa44b4a139d68aba253ded967c1c8961439601def,https://query1.finance.yahoo.com/v8/finance/chart/HCA?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+UHS,SEC,"UNIVERSAL HEALTH SERVICES, INC.",db2fd9343474d4964e34d336884f61f3fc500cafd4b42fd526044cad70cf1dd8,https://data.sec.gov/api/xbrl/companyfacts/CIK0000352915.json
+UHS,Yahoo,"Universal Health Services, Inc.",d0704ef7d8e6bfbb37e43450bdaa27f31d1eed0154f14bc4daf4f9ec01996eb5,https://query1.finance.yahoo.com/v8/finance/chart/UHS?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+THC,SEC,TENET HEALTHCARE CORP,a2451f067ee5b4e22758c2cbb2b62a7254c6d640ff7da4eba0185510cfe5f711,https://data.sec.gov/api/xbrl/companyfacts/CIK0000070318.json
+THC,Yahoo,Tenet Healthcare Corporation,3ff0e44441d9e5b5904f3bf1ddf044a34f7992960f4842e0e6da6978f054ad7b,https://query1.finance.yahoo.com/v8/finance/chart/THC?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+CYH,SEC,"COMMUNITY HEALTH SYSTEMS, INC.",d0d0c06efcf64eba8314f144c3709191c5b835001a34dbb2ffa2134071900ad2,https://data.sec.gov/api/xbrl/companyfacts/CIK0001108109.json
+CYH,Yahoo,"Community Health Systems, Inc.",3f3dcf169d0f460a7e7e25087ebaebd33aabaca8265b7fb2731b5ac0a7b9eab2,https://query1.finance.yahoo.com/v8/finance/chart/CYH?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+AMGN,SEC,Amgen Inc.,fc0346d9b99fb7e42d6d7a4c1f2c674c89a41002ee7c7bc3656e980b3d8d0c75,https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json
+AMGN,Yahoo,Amgen Inc.,0994b935e815f8e151af2dd54c17be1d9fd83cb60d3c48edd42a9156dc69d55e,https://query1.finance.yahoo.com/v8/finance/chart/AMGN?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+BIIB,SEC,BIOGEN INC.,61389e4963242629c5440129978761851e52624625fecff6fa504cf852b1fc5e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000875045.json
+BIIB,Yahoo,Biogen Inc.,84ebcefd795b88100fedffcb51545456906e53ba9c4e7490b4b4cadff747daaf,https://query1.finance.yahoo.com/v8/finance/chart/BIIB?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+REGN,SEC,"REGENERON PHARMACEUTICALS, INC.",d47a08403f501788b73699104a957f2d6d7877282e690058c932754a96d1455e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000872589.json
+REGN,Yahoo,"Regeneron Pharmaceuticals, Inc.",88ee7831427777438be125e28d1b918223c30946cb0009f2ae0a232c5cc60b26,https://query1.finance.yahoo.com/v8/finance/chart/REGN?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+VRTX,SEC,VERTEX PHARMACEUTICALS INC / MA,f945af214c4a738f8210c12cd72e3aeedd9257f77a8e0c060a23262ac1ae4e25,https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json
+VRTX,Yahoo,Vertex Pharmaceuticals Incorporated,0f8a7298cdb8abf9ac68806c312e53a4e87339c3707a7f433ad41fef4c5595c5,https://query1.finance.yahoo.com/v8/finance/chart/VRTX?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ALGN,SEC,"ALIGN TECHNOLOGY, INC.",6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json
+ALGN,Yahoo,"Align Technology, Inc.",69547efc1dc0d1c435e1c75a575656198c757ea6d814c2085d758bdf0a5de729,https://query1.finance.yahoo.com/v8/finance/chart/ALGN?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+EW,SEC,EDWARDS LIFESCIENCES CORPORATION,e195d299388898d8dbc3b66bce5b16ff07cad4f2b35b2858b36e508af640e025,https://data.sec.gov/api/xbrl/companyfacts/CIK0001099800.json
+EW,Yahoo,Edwards Lifesciences Corporation,01623c5f686e2af9307b90f0114919c2b6c4e223d9c747fd19b5cc23438f2221,https://query1.finance.yahoo.com/v8/finance/chart/EW?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+PODD,SEC,INSULET CORPORATION,ec5298b9bf1cff30e1d47e37f1fd91791c48944b5a1cb2f60deba7104d5fa28a,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json
+PODD,Yahoo,Insulet Corporation,5c61aa5b6d1d94228032d626f67ed6bf143ba58dddb951169855d2c175b36d71,https://query1.finance.yahoo.com/v8/finance/chart/PODD?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+DXCM,SEC,"DEXCOM, INC.",df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json
+DXCM,Yahoo,"DexCom, Inc.",d9572aa16681f78ce641067dda95ff57985786ee0531f5c5e52e549b2d77060d,https://query1.finance.yahoo.com/v8/finance/chart/DXCM?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+CHE,SEC,CHEMED CORPORATION,e39862d4c7557a1dca24e1cf34488babafb71f6a09e254e0e609a7a39c97c90e,https://data.sec.gov/api/xbrl/companyfacts/CIK0000019584.json
+CHE,Yahoo,Chemed Corporation,cf09d1d4330d651ac98e3ae409c5e5ac29b3ba409f6c0ef518ba780fa5553c2a,https://query1.finance.yahoo.com/v8/finance/chart/CHE?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+ENSG,SEC,"ENSIGN GROUP, INC",50ad4cda6909e1ce4a8745c5f449fe1a7254f4ba760d7f7f206bf3e7e9b4ccf1,https://data.sec.gov/api/xbrl/companyfacts/CIK0001125376.json
+ENSG,Yahoo,"The Ensign Group, Inc.",50c21720ba93ec6dfc193886e581f595c77a294d7530d677c2fe421f626395ad,https://query1.finance.yahoo.com/v8/finance/chart/ENSG?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+SEM,SEC,SELECT MEDICAL HOLDINGS CORP,adff5312b4f178f83d3432fd40b0d43d9f03d2682c3aab44fc0bd8707f4a58c3,https://data.sec.gov/api/xbrl/companyfacts/CIK0001320414.json
+SEM,unavailable,No comparable price series after acquisition,,https://query1.finance.yahoo.com/v8/finance/chart/SEM?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+SGRY,SEC,"Surgery Partners, Inc.",8ef55181a02ff0e9a510ce70ca914a646c688a2665fb432009a352d497931acd,https://data.sec.gov/api/xbrl/companyfacts/CIK0001638833.json
+SGRY,Yahoo,"Surgery Partners, Inc.",c339a586ffea443bd64ec3ac805ec629a8bfc615b79fa0d4085b605b649e02bd,https://query1.finance.yahoo.com/v8/finance/chart/SGRY?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+XLV,Yahoo,State Street Health Care Select Sector SPDR ETF,c91f2125e032ba1a273bb744a627013b6ce1dfc975e4080d97b02e247de73e94,https://query1.finance.yahoo.com/v8/finance/chart/XLV?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
+SPY,Yahoo,State Street SPDR S&P 500 ETF Trust,ec580a2134cceb1a1f95210dc4c145ed2baa79569fb3577dc13937334d4942c2,https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1325376000&period2=1793491200&interval=1d&events=div%2Csplits
