@@ -1,0 +1,4 @@
+terminal_value,paths,shortfalls,conditional_probability
+all,120000,35122,0.29268333333333
+positive,79974,12274,0.15347487933578
+nonpositive,40026,22848,0.57082896117524
