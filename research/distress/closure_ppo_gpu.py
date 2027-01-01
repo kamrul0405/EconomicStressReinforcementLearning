@@ -48,14 +48,20 @@ def probs(z,mask):
     a=np.where(mask,z,-np.inf);x=np.exp(a-a.max(axis=1,keepdims=True));return x/x.sum(axis=1,keepdims=True)
 def starts(rng):
     s=np.concatenate([rng.choice(m.valid[m.valid//(K*A*R)==t],PATHS//H) for t in range(H)]).astype('i');rng.shuffle(s);return s
-def train(seed,masked,dev):
+def train(seed,masked,dev,obs_map=None):
+    # Optional tying of observation rows; simulation and cash still use true state.
+    if obs_map is not None:
+        assert not masked and obs_map.shape==(N,)
+        np.testing.assert_array_equal(m.state_mask,m.state_mask[obs_map])
+        np.testing.assert_array_equal(obs_map,obs_map[obs_map])
     rng=np.random.default_rng(seed)
     size=NM if masked else N;mask=m.mask_mask if masked else m.state_mask
     z=np.zeros((size,U));v=np.zeros(size);mom=z.copy();rms=z.copy();step=0;hist=[]
     for u in range(UPDATES):
         p=probs(z,mask);s0=starts(rng);ua=rng.random((PATHS,H),dtype=np.float32);ur=rng.random((PATHS,H),dtype=np.float32)
-        st,ac,rew=dev.sample(p.astype('f'),s0,ua,ur,masked)
+        st,ac,rew=dev.sample((p if obs_map is None else p[obs_map]).astype('f'),s0,ua,ur,masked)
         active=st>=0;raw=st[active];s=m.mask_index[raw] if masked else raw
+        if obs_map is not None:s=obs_map[raw]
         if u==0:
             for t in range(H-1):
                 ok=active[:,t]&active[:,t+1]
@@ -85,6 +91,7 @@ def train(seed,masked,dev):
         if u in [0,49,99,149,199,249,UPDATES-1]:
             pol=np.argmax(np.where(mask,z,-np.inf),axis=1)
             if masked:pol=pol[m.mask_index]
+            if obs_map is not None:pol=pol[obs_map]
             pol=pol.reshape(H,K,A,R)
             ev=np.array([m.exact(k,pol[:,k])[0] for k in range(K)])
             hist.append([u+1,(u+1)*nactive,ev.mean()])
