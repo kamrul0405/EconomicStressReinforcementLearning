@@ -1,0 +1,7 @@
+# Diagnostic added after the first interaction results
+
+The large unadjusted gap in next-year patient-service deficits, but very small adjusted gap, motivates a direct screen comparison. Treat as exploratory: this is the same data, not a new validation sample.
+
+1. Fit historical deficit risk as a cell mean by negative/non-negative baseline margin. Compare adding thin/non-thin liquidity inside each sign. Estimate only on outcomes through 2021; score recent growers with high rates by baseline year 2022 and 2023 and jointly. Compare squared probability error (Brier); also compare simple negative-margin and thin-liquidity binary alerts against observed outcomes. Assess all eligible high-rate hospitals separately. These are retrospective fiscal-year simulations, not live or release-date forecasts.
+2. Estimate whether the primary interaction using subsequent growth differs from the one using prior growth by evaluating the paired difference in state-level score contributions, not by comparing two p-values.
+3. Check sensitivity of the deficit gap to adding margin terms alone and to a more flexible margin response. Distinguish providers already in deficit from new deficits. Do not tune cutoffs.
