@@ -1,9 +1,48 @@
 # The Hidden Economics of Survival
-**Reinforcement learning and the redistribution of value in healthcare markets**
 
-A neighbouring hospital closes, an imaging network gains patients, or a provider opens new sites. Who can actually finance the extra work? This project separates three questions: where demand goes, which investments are worth making, and whether the operator can fund them before the cash arrives.
+**Hospital investment with proximal policy optimisation (PPO) and Double Q-learning**
 
-[Capital and markets study](research/distress/CYCLE.md) · [Hospital accounts](research/distress/hospital_cycle/README.md) · [Regional policy tests](research/distress/NETWORK_GUIDE.md) · [Methods and sources](research/distress/README.md)
+Where should a hospital network check spare capacity first? A hospital expecting most of the referrals might need to expand whatever the report says. A smaller hospital could be close enough to the decision boundary for the answer to change its order.
+
+[Decision note for investors and operators](research/distress/DECISIONS.md) · [Service constraints](research/distress/access_floor.md) · [Imaging contracts](research/distress/network_risk.md) · [Filing dates](research/distress/analyst_test.md)
+
+## Protecting access changes the purchase
+
+| Test | What changed | What the result means |
+|---|---|---|
+| Two hospitals, both reporting in year two | Getting the 40% recipient's report early captured **78.9%** of the gain from advancing both reports. | A share of an information gain, not a 78.9% return. The other site mattered more under English inputs. |
+| Hold expected service at least as high in every scenario | The maximum fee for that report fell **48.3%**. | A pooled target can still leave one scenario 6.26 percentage points worse off. |
+| Give purchased capacity three more usable months | On matched MRI volumes, early reporting's PPO advantage fell from **4.82% to 0.27%**. | Renters paid less up front but owned fewer continuing rights. The second interval includes zero. |
+| Require peer results to be available in time | Labour cost-share error rose from **0.834 to 0.918 percentage points** across 30 US company quarters. | The apparent hindsight improvement did not survive a filing-date test. The difference is uncertain. |
+
+![Model-optimal reports at each price and service floor](research/distress/results/access_floor/report_menu.png)
+
+The dashed line is the same fee in every row. Optimising financial value alone buys B's report. Protecting expected service in each operating scenario buys neither. [Reproduce the pricing calculation](research/distress/access_floor.md)
+
+![Revaluing rights to additional MRI slots](research/distress/results/network_risk/residual.png)
+
+The same orders look different once the buyer asks which slots remain usable. Each point compares earlier with later information **within** a method; positive means earlier is better. Only the historical activity is observed. Contracts and prices are illustrative.
+
+## Reproduce the decision tests
+
+From a checkout, use Python 3.11 and the [research environment](research/distress/requirements.txt). Run the following from the repository root. These checks use stored policies, not new training.
+
+~~~bash
+cd research/distress
+python advance_report.py --verify
+python price_reports.py --verify
+python access_floor.py --verify
+python network_risk.py --verify
+python network_risk_train.py --verify
+python analyst_test.py --verify
+python decision_limits.py
+~~~
+
+[Policy and training details](research/distress/AUDIT_GUIDE.md) · [Information timing and rollout](research/distress/READ_FIRST.md) · [Cross-policy checks](research/distress/NETWORK_GUIDE.md)
+
+## Other capital and market tests
+
+[Capital and markets study](research/distress/CYCLE.md) · [Hospital accounts](research/distress/hospital_cycle/README.md) · [Research log and sources](research/distress/README.md)
 
 ## The costliest delay was not the largest one
 
@@ -17,7 +56,7 @@ An alternative timetable still signed all 100 sites within two years. It cut the
 
 | Question | Result | Limit |
 |---|---|---|
-| Does displaced activity protect margins? | 61,006 US hospital-years, 89 closure events and 210 matched pairs. Nearby hospitals saw higher relative discharge growth. | Different pre-trends and uncertain margin effects preclude a causal reading. |
+| Does displaced activity protect margins? | 61,006 US hospital-years, 89 closure or conversion events and 210 matched pairs. Nearby hospitals saw higher relative discharge growth. | Different pre-trends and uncertain margin effects preclude a causal reading. |
 | Does observing capacity help? | Proximal policy optimisation (PPO) with capacity information generated 8.68% more simulated value than masked PPO and reached 99.65% of the exact planning benchmark. | Same controlled model, not estimated investment returns. |
 | Should a network first improve reporting or its algorithm? | In the MRI simulation, receiving data two months earlier accounted for 4.88 of 6.46 percentage points of cost reduction; changing the decision rule accounted for 1.58. | Average over both orders of change. Historical NHS activity, hypothetical prices. No claim of patient benefit. |
 | Do growing hospitals with low liquidity face new losses? | The 17-point raw gap in subsequent patient-service deficits shrank to 0.9 points after adjustment. | Many started in deficit. The adjusted difference is uncertain. |
@@ -28,7 +67,7 @@ An alternative timetable still signed all 100 sites within two years. It cut the
 
 Among the same eligible healthcare companies, stock selection did better than switching subsectors in one higher-rate period. **Neither approach made money after assumed costs over the full sample.** This is a reason to investigate differences between operators, not a market timing rule. No trading policy was trained on these returns. [Matched tests and limitations](research/distress/CYCLE.md#2-did-the-cash-flow-signal-travel-across-subsectors)
 
-## Run the checks
+## Earlier benchmark and capital checks
 
 Use Python 3.11. The original continuous-control reproduction and healthcare research have separate [benchmark](requirements.txt) and [research](research/distress/requirements.txt) environments. In the research environment:
 
