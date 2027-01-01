@@ -30,7 +30,7 @@ def build(verify):
     np.testing.assert_allclose(np.quantile(end,[.05,.5,.95]),t[['p05','median','p95']].iloc[-1],atol=1e-10)
     rows=[]
     for name,subset in [('all',np.ones(end.size,bool)),('positive',end>0),('nonpositive',end<=0)]:
-        rows.append([name,subset.sum(),(subset&~ok).sum(),(subset&~ok).sum()/subset.sum()])
+        rows.append([name,int(subset.sum()),int((subset&~ok).sum()),(subset&~ok).sum()/subset.sum()])
     z=pd.DataFrame(rows,columns=['terminal_value','paths','shortfalls','conditional_probability'])
     out=OUT/'liquidity.csv'
     if verify:pd.testing.assert_frame_equal(z,pd.read_csv(out),rtol=1e-10,atol=1e-10)
