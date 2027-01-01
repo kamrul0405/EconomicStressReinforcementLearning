@@ -1,0 +1,13 @@
+groups,rule,test,gap,extreme,windows
+original,chg,within,8.58885583672,5,50
+original,chg,net,-0.490481386049,49,50
+original,chg,difference,9.07933722277,11,50
+original,quality,within,6.2970227698,11,50
+original,quality,net,-2.35093655165,44,50
+original,quality,difference,8.64795932145,11,50
+broad,chg,within,6.92051687649,12,50
+broad,chg,net,0.377106309047,49,50
+broad,chg,difference,6.54341056745,26,50
+broad,quality,within,3.82439458044,17,50
+broad,quality,net,-0.635080314931,49,50
+broad,quality,difference,4.45947489537,38,50
