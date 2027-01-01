@@ -1,12 +1,43 @@
 # The Hidden Economics of Survival
 
-**Hospital investment with proximal policy optimisation (PPO) and Double Q-learning**
+**Hospital investment with proximal policy optimisation and Double Q-learning**
 
-Where should a hospital network check spare capacity first? A hospital expecting most of the referrals might need to expand whatever the report says. A smaller hospital could be close enough to the decision boundary for the answer to change its order.
+A hospital can have empty beds and still lack the capacity to accept another referral. This study asks when a network should pay for information about those beds before it buys equipment or hires staff.
 
-[Decision note for investors and operators](research/distress/DECISIONS.md) · [Service constraints](research/distress/access_floor.md) · [Imaging contracts](research/distress/network_risk.md) · [Filing dates](research/distress/analyst_test.md)
+[The price of a second report](research/distress/INFORMATION_PRICES.md) · [Investment note](research/distress/DECISIONS.md) · [Model design](research/distress/staff_value.md) · [Real hospital records](research/distress/operational_check.md)
 
-## A report or a more flexible buyer?
+## A service commitment changes what two reports are worth
+
+The network expects hospital A to receive 60% of displaced work, B the remaining 40%. In one simulation the buyer expands B first. Learning that B has spare beds does not change the order. Nor does a favourable staffing check on its own. **Together, the reports persuade the buyer to expand A instead.** The space at B now looks usable without an expansion.
+
+![Joint and separate values of occupancy and staffing reports; sensitivity to staffing report accuracy](research/distress/results/information_prices/staffing.png)
+
+The left panel compares the gain from purchasing both reports with the sum of their separate gains. Without a service requirement they overlap. When the buyer has to preserve the expected workload served, they complement one another on average. The right panel holds the rule fixed while changing the accuracy of the staffing check. Thin lines are individual training runs. Values are simulated discounted units, not percentages or dollars.
+
+- **Test against a flexible buyer.** Both buyers see the same construction price, can choose any feasible first action and have the same learned continuation policies. The main comparison uses 36 new cost and capacity settings and ten pairs of trained policies. Both reports helped in 24 of 36 settings, before fees. A comparison without the service constraint reversed the sign of the interaction.
+- **Test the simpler explanation.** A planning control gives the same direction. The result concerns how information changes a constrained purchase, not an advantage unique to reinforcement learning. [Protocol and limitations](research/distress/staff_value_protocol.md)
+- **Test against observed data.** In 8,102 US hospital transitions, annual payroll staffing did not improve a forecast of growth beyond occupancy and hospital history. Annual headcount is not a measure of which beds can take the next referral. In England, recorded available beds already have to be staffed.
+- **Test the policy itself.** Evaluating learned action probabilities rather than always taking the highest-scoring action produced a similar mean benefit from capacity information (8.62% versus 8.68%). [Independent evaluation](research/distress/stochastic_eval.md)
+
+### Reproduce the extension
+
+From a checkout with the [research dependencies](research/distress/requirements.txt) installed, run:
+
+~~~bash
+cd research/distress
+python stochastic_eval.py --verify
+python staff_value.py --verify
+python information_prices.py --verify
+python information_prices.py
+python journal_front.py
+python journal_back.py
+~~~
+
+These checks and figures run from stored outputs. The separate [annual staffing test](research/distress/operational_check.md) needs the pinned CMS files; use its source and hash instructions. The 36 settings are a model stress test, not independent health systems. The results do not establish a trading strategy, clinical outcomes or actual hospital profits.
+
+## Earlier experiments
+
+### Repricing the same investment options
 
 The first comparison gave one manager an early report and left the other following an old purchasing plan. A tougher test lets both managers see the latest construction price and choose among the same three plans. Only one sees the occupancy report. Both must preserve expected service relative to the delayed policy.
 
@@ -14,7 +45,7 @@ The first comparison gave one manager an early report and left the other followi
 
 The fractions are model inputs, not thresholds estimated from hospital outcomes. The new training seeds test repeatability, not external validity. [Ten additional GPU fits, full controls and exceptions](research/distress/robustness25.md)
 
-## Protecting access changes the purchase
+### Protecting access changes the purchase
 
 | Test | What changed | What the result means |
 |---|---|---|
@@ -31,7 +62,7 @@ The dashed line is the same fee in every row. Optimising financial value alone b
 
 The same orders look different once the buyer asks which slots remain usable. Each point compares earlier with later information **within** a method; positive means earlier is better. Only the historical activity is observed. Contracts and prices are illustrative.
 
-## Reproduce the decision tests
+### Reproduce the earlier decision tests
 
 From a checkout, use Python 3.11 and the [research environment](research/distress/requirements.txt). Run the following from the repository root. These checks use stored policies, not new training.
 

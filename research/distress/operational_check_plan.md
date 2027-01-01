@@ -1,0 +1,13 @@
+# Operational capacity and staffing: prospective annual-history falsification
+
+Written before computing relationships or scores. Existing panel and prior negative occupancy/liquidity models were known; the archived cost-report headers were inspected. This is exploratory holdout research on reused data, not preregistration.
+
+Question: can reported workforce measures help identify hospitals whose nominal spare capacity translates into activity growth, or whose increased activity translates into operating income? Occupancy alone is not deployable staffing. Annual FTE covers hospital-wide employment (including nonclinical staff), and outsourced direct-patient-care spending is not an hours measure.
+
+Use manifest-pinned 2011-24 CMS extracts already obtained. Stable short-term and critical-access hospitals with contiguous full fiscal years. Freeze screen on baseline/prior and matched next year. Compare in FY2023-24 with models trained only on completed target fiscal years through 2020 (FY2021-22 gap). Same cohort for each comparator. All features refer to baseline or prior period; source extract is revised data, not as-filed vintage. No trading-time inference.
+
+Primary: among all test transitions, Brier error for next-year discharge growth >5% after annualising year length. Secondary: among transitions with realised >5% growth, Brier error for next-year patient-service margin declining >1pp; conditional scenario evidence, not a prospective growth-selected portfolio. Report low (<75%) and high occupancy, annual years, and both facility types. State-cluster bootstrap (sampling all observations per state together), 10,000 draws. Positive improvement means baseline Brier minus enhanced Brier. No threshold or model selection on test data.
+
+Comparators: fixed regularised logistic regression using same imputation, scaling, and cohort. Capacity model: facility type, occupancy and square, log beds, prior occupancy delta, prior bed growth, prior annualised discharge growth, starting margin and outpatient charge fraction. Staff model adds log payroll FTE per bed, prior FTE growth minus bed growth; expanded model adds direct patient care contract labour fraction of contract plus payroll salaries, and its prior change. Missing contract cost not treated as zero. Same baseline/history rows in all models. Complete payroll staffing sensitivity, and staff-only model using staffing vs occupancy fields, never select best from test. Primary metric is staff model vs capacity model, and expanded model secondary.
+
+Spare capacity is not a treatment; staffing ratios can reflect mix, productivity, demand expectations or decisions already made. Fixed holdout established in fiscal-year event time, not verified dates of report availability.
