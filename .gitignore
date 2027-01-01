@@ -7,3 +7,12 @@ paper/
 *.cleanrlmodel
 .env
 *-stderr.txt
+# Keep raw financial downloads and per-security vendor inputs local.
+/research/distress/data/market_cache/
+/research/distress/data/wider_healthcare/
+/research/distress/results/market*/snapshots.csv
+/research/distress/results/market*/benchmark.csv
+/research/distress/results/market/extra_returns.csv
+/research/distress/results/market/holdings.csv
+/research/distress/results/market/challenge_trades.csv
+/research/distress/results/market/quarters.csv

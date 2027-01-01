@@ -28,7 +28,7 @@ CPU replays load frozen neural weights, not hand-selected actions.
     python network_readback.py
     python network_cash.py --verify
     python network_gate.py --verify
-    python market_verify.py --verify
+    python cycle_verify.py
     python feed_plot.py
 
 Figure 12: results/scarcity/feed/control.pdf. Panels A and B use the earlier
@@ -225,7 +225,7 @@ optional raw-cache check. The annual analysis replaces the generic 2012 RDNT
 component with reported net service revenue of 647.153m from
 https://www.sec.gov/Archives/edgar/data/790526/000101968713000862/radnet_10k-123112.htm .
 The first usable original RDNT trading feature is from 2016 and did not use it.
-See the earlier market section for trading assumptions and the negative full
+See the [market section](README.md#market-extension-a-falsifiable-equity-test-separate-from-ppo) for trading assumptions and the negative full
 sample result. Do not infer that all capex reductions represent deferred maintenance.
 
 The project question and financial emphasis were directed by the author.
